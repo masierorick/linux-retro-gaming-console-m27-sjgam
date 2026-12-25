@@ -1,0 +1,5 @@
+#!/bin/bash
+# m27cc senza le opzioni di CPU che zig scrive in un altro modo (la CPU e' gia' fissata)
+b=m27cc; [ "$(basename $0)" = m27xf ] && b=m27cxx
+a=(); for i in "$@"; do case "$i" in -mcpu=*|-mfpu=*|-mfloat-abi=*|-march=*|-mtune=*) ;; *) a+=("$i");; esac; done
+exec $b "${a[@]}" -Wno-date-time

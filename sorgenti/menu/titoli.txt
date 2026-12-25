@@ -1,0 +1,979 @@
+DOS/仙剑奇侠传	The Legend of Sword and Fairy
+DOS/射雕英雄传	She Diao Ying Xiong Zhuan
+DOS/江南才子唐伯虎	Jiang Nan Cai Zi Tang Bo Hu
+DOS/江南才子唐伯虎.pure	Jiang Nan Cai Zi Tang Bo Hu (Pure)
+DOS/金庸群侠传	Jin Yong Qun Xia Zhuan
+DOS/鹿鼎记	Lu Ding Ji (The Deer and the Cauldron)
+FC/洛克人CX（2013）	Rockman CX (2013)
+FC/涂鸦世界 1	Doodle World
+FC/涂鸦世界 1 - 重绘版	Doodle World (Remastered)
+FC/龙战士 - 飞星版	Dragon Warrior - Flying Star
+GBAH/GBA双截龙终极奥义-闪电光速升龙拳	Double Dragon Advance [Hack]
+GBAH/[无敌版]0462 星际宝贝 select+方向	Lilo & Stitch [Select+direction]
+GBAH/[无敌版]3D間諜小子	Spy Kids 3-D - Game Over [Invincible]
+GBAH/[无敌版]GBA高达seed destiny	Mobile Suit Gundam SEED Destiny [Invincible]
+GBAH/[无敌版]R-Type III 	R-Type III [Invincible]
+GBAH/[无敌版]SD高達G世紀A	SD Gundam G Generation Advance [Invincible]
+GBAH/[无敌版]THE KOF EX2 EM BY DDJ	The King of Fighters EX2 [Invincible]
+GBAH/[无敌版]Z.O.E. 2173 Testament (J) [T+Chi_shikeyu]	Z.O.E. 2173 - Testament [Invincible]
+GBAH/[无敌版]Z頭小子	Z Head Boy [Invincible]
+GBAH/[无敌版]三国志 - 英杰传hack	Sangokushi Eiketsuden (Hack) [Invincible]
+GBAH/[无敌版]三国志孔明传hack	Sangokushi Koumeiden (Hack) [Invincible]
+GBAH/[无敌版]五右衛門	Goemon - New Age Shutsudou! [Invincible]
+GBAH/[无敌版]伊登战机2无限炸弹	Iridion II [Infinite bombs]
+GBAH/[无敌版]元素大战hack	Elemental Battle (Hack) [Invincible]
+GBAH/[无敌版]光明之魂1	Shining Soul [Invincible]
+GBAH/[无敌版]光明之魂2	Shining Soul II [Invincible]
+GBAH/[无敌版]光明之魂2無敵靜態版	Shining Soul II (Static) [Invincible]
+GBAH/[无敌版]光明之魂2魔法忍者	Shining Soul II (Ninja) [Invincible]
+GBAH/[无敌版]光明之魂2黑暗法師	Shining Soul II (Dark Wizard) [Invincible]
+GBAH/[无敌版]光明之魂改版	Shining Soul (Hack) [Invincible]
+GBAH/[无敌版]公主聯盟	Princess Alliance [Invincible]
+GBAH/[无敌版]决战九头蛇修改版	Battle of Hydra (Hack) [Invincible]
+GBAH/[无敌版]分裂細胞混沌	Splinter Cell - Chaos [Invincible]
+GBAH/[无敌版]勇者斗恶龙 怪兽篇-旅团之心 英文修改版HP999 MP999	Dragon Quest Monsters - Caravan Heart [English, HP/MP 999]
+GBAH/[无敌版]恶魔城-晓月圆舞曲(HACK)	Castlevania - Aria of Sorrow (Hack) [Invincible]
+GBAH/[无敌版]悟空斗剧  金钱无限	Dragon Ball Z - Supersonic Warriors [Infinite money]
+GBAH/[无敌版]惡魔城 曉月	Castlevania - Aria of Sorrow [Invincible]
+GBAH/[无敌版]惡魔城 月之輪回	Castlevania - Circle of the Moon [Invincible]
+GBAH/[无敌版]惡魔城 白夜	Castlevania - Harmony of Dissonance [Invincible]
+GBAH/[无敌版]拳皇EX2	The King of Fighters EX2 [Invincible]
+GBAH/[无敌版]拳皇EX2-2.3霸战之血八神爆走版	The King of Fighters EX2 (Orochi Iori 2.3) [Invincible]
+GBAH/[无敌版]拳皇EX无限气.gba	The King of Fighters EX [Infinite power]
+GBAH/[无敌版]換裝迷宮3	Disney's Magical Quest 3 [Invincible]
+GBAH/[无敌版]新 我們的太陽	Shin Bokura no Taiyou [Invincible]
+GBAH/[无敌版]最終幻想4	Final Fantasy IV Advance [Invincible]
+GBAH/[无敌版]最終幻想5	Final Fantasy V Advance [Invincible]
+GBAH/[无敌版]最終幻想6	Final Fantasy VI Advance [Invincible]
+GBAH/[无敌版]柯南	Detective Conan [Invincible]
+GBAH/[无敌版]槍火英雄	Gunstar Super Heroes [Invincible]
+GBAH/[无敌版]機器人大戰A	Super Robot Taisen A [Invincible]
+GBAH/[无敌版]機器人大戰D	Super Robot Taisen D [Invincible]
+GBAH/[无敌版]機器人大戰J	Super Robot Taisen J [Invincible]
+GBAH/[无敌版]機器人大戰OG1	Super Robot Taisen - Original Generation [Invincible]
+GBAH/[无敌版]機器人大戰OG2	Super Robot Taisen - Original Generation 2 [Invincible]
+GBAH/[无敌版]機器人大戰R	Super Robot Taisen R [Invincible]
+GBAH/[无敌版]歡樂足球 	Happy Soccer [Invincible]
+GBAH/[无敌版]歡樂農場	Happy Farm [Invincible]
+GBAH/[无敌版]決戰九頭蛇	Battle of Hydra [Invincible]
+GBAH/[无敌版]沙羅曼蛇	Salamander [Invincible]
+GBAH/[无敌版]洛克人EXE2	Mega Man Battle Network 2 [Invincible]
+GBAH/[无敌版]洛克人ZERO1	Mega Man Zero [Invincible]
+GBAH/[无敌版]洛克人ZERO2	Mega Man Zero 2 [Invincible]
+GBAH/[无敌版]洛克人ZERO3	Mega Man Zero 3 [Invincible]
+GBAH/[无敌版]洛克人ZERO4	Mega Man Zero 4 [Invincible]
+GBAH/[无敌版]海賊王-少年跳躍	One Piece [Invincible]
+GBAH/[无敌版]游戲王8	Yu-Gi-Oh! 8 [Invincible]
+GBAH/[无敌版]特魯尼克3	Torneko no Daibouken 3 Advance [Invincible]
+GBAH/[无敌版]王國之心	Kingdom Hearts - Chain of Memories [Invincible]
+GBAH/[无敌版]瓦里奥世界hack	Wario World (Hack) [Invincible]
+GBAH/[无敌版]真三國無雙	Dynasty Warriors Advance [Invincible]
+GBAH/[无敌版]鬼太郎	GeGeGe no Kitarou [Invincible]
+GBAH/[无敌版]鬼武者	Onimusha Tactics [Invincible]
+GBAH/[无敌版]鬼眼狂刀	Samurai Deeper Kyo [Invincible]
+GBAH/[无敌版]魂斗羅	Contra Advance - The Alien Wars EX [Invincible]
+GBAH/[无敌版]龍珠GT	Dragon Ball GT - Transformation [Invincible]
+GBAH/[无敌版]龍珠_悟空的遺產2 select+上=补血 select+下=补魔	Dragon Ball Z - The Legacy of Goku II [Select+Up HP, Select+Down EP]
+GBAH/[无敌版]龍珠大冒險	Dragon Ball - Advanced Adventure [Invincible]
+GBAH/gba 晓之女神 苍炎勇者汉化版 HACK	Fire Emblem - Radiant Dawn (Hack, Chinese)
+GBAH/gba零点任务改版 B键加血	Metroid - Zero Mission [B refills health]
+GBAH/超魔界村R（少女版）	Super Ghouls 'n Ghosts R [Girl version]
+GENH/DJ男孩[无敌版]	DJ Boy [Invincible]
+GENH/VR战士2[无敌版]	Virtua Fighter 2 [Invincible]
+GENH/X战警2[万磁王版无限血]	X-Men 2 - Clone Wars (Magneto) [Infinite health]
+GENH/X混乱射线[无限命部分无敌]	X Chaos Ray [Invincible, infinite lives]
+GENH/三国志-乱世群英[繁体修改版]	San Guo Zhi - Luan Shi Qun Ying [Hack]
+GENH/三国志3[繁体修正加强完美版]	Romance of the Three Kingdoms III [Plus]
+GENH/亡灵界线[7命血不减]	Undead Line [Infinite lives, infinite health]
+GENH/企鹅[无敌版]	Penguin Land [Invincible]
+GENH/众神[无敌版]	Gods [Invincible]
+GENH/侏罗纪公园2-失落的世界[不减命]	The Lost World - Jurassic Park [Infinite lives]
+GENH/僵尸邻居[无限血无线弹药]	Zombies Ate My Neighbors [Infinite health]
+GENH/元素支配者[无限血]	Elemental Master [Infinite health]
+GENH/光明力量2-古代之封印[高成长版]	Shining Force II
+GENH/光环战机[无敌版]	Halo Fighter [Invincible]
+GENH/光辉传说[无敌版]	Radiant Legend [Invincible]
+GENH/兰博3[无限命]	Rambo III [Infinite lives]
+GENH/兽王记[无限命]	Altered Beast [Infinite lives]
+GENH/出击飞龙2[9命版]	Strider II [9 lives]
+GENH/割喉岛[无限命]	Cutthroat Island [Infinite lives]
+GENH/力量之翼[无敌版]	Wings of Power [Invincible]
+GENH/北斗神拳[无敌版]	Last Battle (Fist of the North Star) [Invincible]
+GENH/十三张麻将-'98美少女[修改版]	Shi San Zhang Mahjong - '98 Mei Shao Nu [Hack]
+GENH/午夜出击[无限命B更换武器]	Midnight Resistance [Infinite lives]
+GENH/危机之种[无限血]	Seed of Crisis [Infinite health]
+GENH/原子机械童[无敌版]	Atomic Robo-Kid [Invincible]
+GENH/原子超人[无敌版]	Atomic Superman [Invincible]
+GENH/双胞胎小飞机[无敌版]	Twin Planes [Invincible]
+GENH/吉姆力量[无限命]	Jim Power [Infinite lives]
+GENH/吞食天地3[修改版]	Tun Shi Tian Di III [Hack]
+GENH/咆哮[无限血gen版]	Growl [Infinite health]
+GENH/四天明王[无敌版]	Shiten Myouou [Invincible]
+GENH/大地枪声[无敌版]	Gunfire on the Land [Invincible]
+GENH/大流士2[无敌版]	Darius II [Invincible]
+GENH/大海哮-火箭骑士[无限命]	Rocket Knight - Sea Roar [Infinite lives]
+GENH/大航海时代2 (繁) (加强版)	Uncharted Waters - New Horizons (Traditional Chinese) [Plus]
+GENH/大航海时代2[意志加强版v1.9CⅢ+]	Uncharted Waters - New Horizons [Plus v1.9]
+GENH/太空哈利2[无敌版]	Space Harrier II [Invincible]
+GENH/太空战士-魔法战士[修正版]	Barver Battle Saga [Fixed]
+GENH/太空战士-魔法战士[经验金钱修改版]	Barver Battle Saga [EXP and money]
+GENH/失落的世界[无敌]	Forgotten Worlds [Invincible]
+GENH/奇异岛[无敌版]	Strange Island [Invincible]
+GENH/威威世界[无敌版]	Wani Wani World [Invincible]
+GENH/威威世界[无敌版红屏修正]	Wani Wani World [Red screen fix]
+GENH/孔雀王2[无敌]	Mystic Defender (Kujaku Ou 2) [Invincible]
+GENH/封神英杰传[修正版]	Feng Shen Ying Jie Zhuan [Fixed]
+GENH/巫术神界[简体木材修正版]	Sorcerer's Kingdom [Fixed]
+GENH/帝国皇朝-亚瑟传说[一战满级A键不遇敌]	Empire Dynasty - Legend of Arthur [Max level, A no encounters]
+GENH/帝国皇朝-亚瑟传说[修正版]	Empire Dynasty - Legend of Arthur [Fixed]
+GENH/幸运兄弟[无敌版]	Lucky Brothers [Invincible]
+GENH/异形战士[无限血]	Alien Soldier [Infinite health]
+GENH/异形风暴[无限能量]	Alien Storm
+GENH/彩虹岛[全钻石无敌版]	Rainbow Islands Extra [Invincible]
+GENH/影舞者[无敌暂停键加卷轴]	Shadow Dancer - The Secret of Shinobi [Invincible]
+GENH/影舞者[无限命]	Shadow Dancer - The Secret of Shinobi [Infinite lives]
+GENH/御空者[无敌版]	Sky Rider [Invincible]
+GENH/忍者武雷传说[修正版]	Ninja Burai Densetsu [Fixed]
+GENH/忍者神龟-史雷德回归[无限命]	TMNT - The Hyperstone Heist [Infinite lives]
+GENH/忍者神龟-格斗锦标赛[终极简化出招]	TMNT - Tournament Fighters [Easy moves]
+GENH/怒之铁拳	Streets of Rage
+GENH/怒之铁拳1(无敌版)	Streets of Rage [Invincible]
+GENH/怒之铁拳2[23人加强修改版]	Streets of Rage 2 [23 characters Plus]
+GENH/怒之铁拳2[23人版]	Streets of Rage 2 [23 characters]
+GENH/怒之铁拳2[上B换人开始键满血bin版]	Streets of Rage 2 [Up+B change character]
+GENH/怒之铁拳2[开始键满血]	Streets of Rage 2 [Start refills health]
+GENH/怒之铁拳2[无限血]	Streets of Rage 2 [Infinite health]
+GENH/怒之铁拳2[测试版]	Streets of Rage 2 [Beta]
+GENH/怒之铁拳2[简]	Streets of Rage 2 [Chinese]
+GENH/怒之铁拳2不知火舞+麻宫雅典娜+镇元斋	Streets of Rage 2 [Mai, Athena, Chin]
+GENH/怒之铁拳2大蛇版修复完美	Streets of Rage 2 [Orochi]
+GENH/怒之铁拳2女主角脱掉衣服 (B+↑更改主角，START加HP)	Streets of Rage 2 [Female character hack]
+GENH/怒之铁拳2女孩天堂	Streets of Rage 2 [Girls' Paradise]
+GENH/怒之铁拳2小李和王飞拯救城市版	Streets of Rage 2 [Xiao Li & Wang Fei]
+GENH/怒之铁拳2库拉版	Streets of Rage 2 [Kula]
+GENH/怒之铁拳2张飞	Streets of Rage 2 [Zhang Fei]
+GENH/怒之铁拳2战斧猛男版	Streets of Rage 2 [Golden Axe]
+GENH/怒之铁拳2真人快打分尸版	Streets of Rage 2 [Mortal Kombat]
+GENH/怒之铁拳2真人快打刘康	Streets of Rage 2 [Liu Kang]
+GENH/怒之铁拳2美美完美版	Streets of Rage 2 [Mei Mei]
+GENH/怒之铁拳2蜘蛛侠系列毒药版	Streets of Rage 2 [Spider-Man, Venom]
+GENH/怒之铁拳2邪恶小布欧版	Streets of Rage 2 [Evil Majin Buu]
+GENH/怒之铁拳33个boss 加强版	Streets of Rage 3 [3 bosses Plus]
+GENH/怒之铁拳3ELLE版	Streets of Rage 3 [Elle]
+GENH/怒之铁拳3[全人物美版]	Streets of Rage 3 [All characters, USA]
+GENH/怒之铁拳3[开始键换人版]	Streets of Rage 3 [Start changes character]
+GENH/怒之铁拳3[简]	Streets of Rage 3 [Chinese]
+GENH/怒之铁拳3墨镜保镖	Streets of Rage 3 [Bodyguard]
+GENH/怒之铁拳3拳皇姣蛇	Streets of Rage 3 [King of Fighters]
+GENH/怒之铁拳3最终boss 加强版	Streets of Rage 3 [Final boss Plus]
+GENH/怒之铁拳3杀意隆 加强版	Streets of Rage 3 [Evil Ryu Plus]
+GENH/怒之铁拳3皮卡丘 美版	Streets of Rage 3 [Pikachu, USA]
+GENH/怒之铁拳3真豪鬼加强版	Streets of Rage 3 [Shin Akuma Plus]
+GENH/怒之铁拳3隆 肯 加强版	Streets of Rage 3 [Ryu, Ken Plus]
+GENH/怒之铁拳3鞭女 袋鼠 加强版	Streets of Rage 3 [Whip girl, Roo Plus]
+GENH/怒之铁拳[9必杀]	Streets of Rage [9 specials]
+GENH/恐龙战队-电影版[无敌版]	Mighty Morphin Power Rangers - The Movie [Invincible]
+GENH/恐龙战队-电影版[无限血]	Mighty Morphin Power Rangers - The Movie [Infinite health]
+GENH/恶魔城-血族[无敌无限跳]	Castlevania - Bloodlines [Invincible, infinite jump]
+GENH/恶魔城-血族[无敌版]	Castlevania - Bloodlines [Invincible]
+GENH/悟空外传[修正版]	Wu Kong Wai Zhuan [Fixed]
+GENH/惑星之谜[无敌版]	Mystery of the Planet [Invincible]
+GENH/惩罚者[命不减]	The Punisher [Infinite lives]
+GENH/惩罚者[无敌版]	The Punisher [Invincible]
+GENH/战士[无限血]	Warrior [Infinite health]
+GENH/战斗原始人[无敌无限血]	Joe & Mac [Invincible, infinite health]
+GENH/战斗玛利亚-大吟釀[无限血]	Battle Mania Daiginjou [Infinite health]
+GENH/战斗玛利亚[无敌选关]	Trouble Shooter (Battle Mania) [Invincible]
+GENH/战斗蛙与双截龙	Battletoads & Double Dragon
+GENH/战斧3[无限命开始键满血满法术bin版]	Golden Axe III [Infinite lives, health hack]
+GENH/战斧[初始血加量法术加量smd版]	Golden Axe
+GENH/战斧之黑暗之水.hack	Golden Axe - Dark Water (Hack)
+GENH/抓鬼大师[无敌版]	Ghost Master [Invincible]
+GENH/拉斯坦传奇2[无敌版]	Rastan Saga II [Invincible]
+GENH/新乞丐王子[HACK版]	Xin Qi Gai Wang Zi (Beggar Prince) [Hack]
+GENH/新乞丐王子[修正版]	Xin Qi Gai Wang Zi (Beggar Prince) [Fixed]
+GENH/新创世纪[繁体无限血]	Xin Chuang Shi Ji [Infinite health]
+GENH/星际枪骑兵[无敌版]	Space Lancer [Invincible]
+GENH/星际武力2[无敌版]	Galaxy Force II [Invincible]
+GENH/暴力克星[无限命bin版]	Violence Buster [Infinite lives]
+GENH/暴力摩托3[无敌版]	Road Rash 3 [Invincible]
+GENH/最终战区[无敌版]	Final Zone [Invincible]
+GENH/机器勇士[无限血]	Machine Warrior [Infinite health]
+GENH/机械战警3[99命800血全武器子弹999]	RoboCop 3 [99 lives]
+GENH/机械蜂[9命版]	Insector X [9 lives]
+GENH/机械蜂[无敌版]	Insector X [Invincible]
+GENH/机甲争霸[无限命]	Mech Battle [Infinite lives]
+GENH/松鼠大战[无限命]	Squirrel King [Infinite lives]
+GENH/格兰达战记[无敌版]	Granada [Invincible]
+GENH/格兰达战记[无限血]	Granada [Infinite health]
+GENH/梦幻之星4-千年纪的终结[全员HPTP999]	Phantasy Star IV [HP/TP 999]
+GENH/梦幻战士SD[无敌版]	SD Valis (Syd of Valis) [Invincible]
+GENH/梦幻战士SD[最大等级无限命]	SD Valis (Syd of Valis) [Max level]
+GENH/梦幻模拟战2[商店物品价格修改版]	Langrisser II [Shop prices]
+GENH/梦幻模拟战2[挑战版0.3商店物品价格修改版]	Langrisser II [Challenge 0.3, shop prices]
+GENH/棉花小魔女[无敌版]	Panorama Cotton [Invincible]
+GENH/森林王子[无限命bin版]	The Jungle Book [Infinite lives]
+GENH/欢乐三兄妹[无敌无限跳]	Animaniacs [Invincible, infinite jump]
+GENH/武器大师[无限血]	Weaponlord [Infinite health]
+GENH/武者-金属一体超级混合装甲[无限命]	M.U.S.H.A. [Infinite lives]
+GENH/武装掠夺者[无敌版]	Armed Raider [Invincible]
+GENH/毁灭歼击[无敌版]	Destruction Fighter [Invincible]
+GENH/水浒传[完美修正版]	Shui Hu Zhuan (Water Margin) [Fixed]
+GENH/水浒风云传[死后加命]	Shui Hu Feng Yun Zhuan
+GENH/汤姆与杰瑞[无限血]	Tom and Jerry - Frantic Antics [Infinite health]
+GENH/沙漠风暴[修改版]	Desert Strike [Hack]
+GENH/洛克人1+2+3[无敌版]	Mega Man - The Wily Wars [Invincible]
+GENH/洛克人X3[无敌版]	Mega Man X3 [Invincible]
+GENH/混乱能量[多血版]	The Chaos Engine (Soldiers of Fortune) [Health hack]
+GENH/漫画地带[5000血AB折飞机不扣血]	Comix Zone
+GENH/火枪英雄[无限血]	Gunstar Heroes [Infinite health]
+GENH/火箭骑士[无限命]	Rocket Knight Adventures [Infinite lives]
+GENH/灵魂战机[无敌版]	Soul Fighter [Invincible]
+GENH/炮灰向前冲[无敌版]	Cannon Fodder [Invincible]
+GENH/烈焰军刀[无限命]	Flame Blade [Infinite lives]
+GENH/燃烧力量[无敌版]	Burning Force [Invincible]
+GENH/爆破公爵[无限命]	Dynamite Duke [Infinite lives]
+GENH/狄克崔西[无敌版]	Dick Tracy [Invincible]
+GENH/狮子王[无限血]	The Lion King [Infinite health]
+GENH/瓦德那森林-特別篇[无敌无限跳]	Wardner Special [Invincible, infinite jump]
+GENH/生化战机[无限命A键隐身攻击]	Bio-Hazard Battle [Infinite lives]
+GENH/电话雀馆[选择键全开]	Tel-Tel Mahjong
+GENH/真实的谎言[无限血]	True Lies [Infinite health]
+GENH/神圣封印[无敌版]	Divine Sealing [Invincible]
+GENH/科技刑警[无敌版]	Technocop [Invincible]
+GENH/究极虎[无敌版]	Twin Cobra [Invincible]
+GENH/空中堡垒[C键调枪加命]	Air Fortress
+GENH/空牙[无限血]	Vapor Trail [Infinite health]
+GENH/空牙[无限血红屏修正]	Vapor Trail [Red screen fix]
+GENH/突变体编年史-地狱伞兵[无限命]	Doom Troopers - Mutant Chronicles [Infinite lives]
+GENH/米奇-不思议魔盒[无限血]	World of Illusion - Mickey & Donald [Infinite health]
+GENH/米奇-狂热的永恒冒险[暂停满命满血满果实]	Mickey Mania [Health hack]
+GENH/粒子斗士2[无敌无限跳]	Particle Fighter 2 [Invincible, infinite jump]
+GENH/粒子斗士2[无限血]	Particle Fighter 2 [Infinite health]
+GENH/索尼克2[无敌版bin版]	Sonic the Hedgehog 2 [Invincible]
+GENH/索尼克[无敌无限跳]	Sonic the Hedgehog [Invincible, infinite jump]
+GENH/终结者2-街机版[无敌版]	T2 - The Arcade Game [Invincible]
+GENH/终结者[无敌版]	The Terminator [Invincible]
+GENH/绿狗[无限命]	Greendog [Infinite lives]
+GENH/美国上尉与复仇者[999血无限命]	Captain America and the Avengers [999 health]
+GENH/美国上尉与复仇者[无限命]	Captain America and the Avengers [Infinite lives]
+GENH/美少女战士[无限命红屏修正]	Sailor Moon [Infinite lives, fixed]
+GENH/翼人[无敌版]	Wings of Wor (Gynoug) [Invincible]
+GENH/联合大作战[无敌版]	Joint Operation [Invincible]
+GENH/能量战士[无敌无限跳]	Energy Warrior [Invincible, infinite jump]
+GENH/脉冲超人[99命无限血]	Pulseman [99 lives, infinite health]
+GENH/腐尸之屋2[无敌版]	Splatterhouse 2 [Invincible]
+GENH/腐尸之屋2[无限命开始键满血ABC跳关bin版]	Splatterhouse 2 [Infinite lives, health hack]
+GENH/腐尸之屋3[99命清版按A回血变身抓人回时间smd版]	Splatterhouse 3 [99 lives, health hack]
+GENH/致命杀手2[99血无线弹药]	Lethal Enforcers II
+GENH/致命格斗3[无限血]	Mortal Kombat 3 [Infinite health]
+GENH/致命格斗[无敌版]	Mortal Kombat [Invincible]
+GENH/花木兰[无敌版]	Hua Mu Lan (Mulan) [Invincible]
+GENH/菲基[无敌版]	Flicky [Invincible]
+GENH/落日骑士[无限命]	Sunset Riders [Infinite lives]
+GENH/蒙纳克皇族-最终战斗传说[简体修正版]	Monarch Royal Family - The Final Battle [Fixed]
+GENH/虎克船长[无敌版]	Hook [Invincible]
+GENH/蚯蚓吉姆2[无限血]	Earthworm Jim 2 [Infinite health]
+GENH/蜘蛛侠与毒液-大屠杀[开始键补血]	Spider-Man & Venom - Maximum Carnage [Health hack]
+GENH/蝙蝠侠[无限命bin版]	Batman [Infinite lives]
+GENH/蝙蝠侠与罗宾[无限血]	The Adventures of Batman & Robin [Infinite health]
+GENH/蝙蝠侠回归[9命版]	Batman Returns [9 lives]
+GENH/蝙蝠侠复仇[无限血]	Batman - Revenge of the Joker [Infinite health]
+GENH/街头争霸[按AB键锁血开始键取消]	Street Smart [Infinite health]
+GENH/街头霸王2-加强版[出招简化版]	Street Fighter II' - Special Champion Edition [Easy moves]
+GENH/街头霸王2-加强版[无敌版]	Street Fighter II' - Special Champion Edition [Invincible]
+GENH/补燃器2[无敌版]	After Burner II [Invincible]
+GENH/诅咒战机[无敌版]	Curse [Invincible]
+GENH/超人[无敌版]	Superman [Invincible]
+GENH/超惑星战记2[血不减暂停后按C子弹满]	Blaster Master 2 [Infinite health]
+GENH/超级幻想地带[无敌版]	Super Fantasy Zone [Invincible]
+GENH/超级忍-大师之返[无限命开始键回血]	Shinobi III - Return of the Ninja Master [Infinite lives, health hack]
+GENH/超级忍[无限命]	The Revenge of Shinobi [Infinite lives]
+GENH/超级泡泡龙[无敌版]	Super Bubble Bobble [Invincible]
+GENH/超级迅雷之刃[无敌版]	Super Thunder Blade [Invincible]
+GENH/超级飞狼[无敌版]	Super Airwolf [Invincible]
+GENH/超能炸弹人[无敌版]	Mega Bomberman [Invincible]
+GENH/越战勇士[无敌版]	Vietnam Warriors [Invincible]
+GENH/越空狂龙[无限血]	Demolition Man [Infinite health]
+GENH/轰天雷2[无限血]	Rolling Thunder 2 [Infinite health]
+GENH/轰天雷3[无限命]	Rolling Thunder 3 [Infinite lives]
+GENH/达人[无敌版]	Truxton [Invincible]
+GENH/达尔文4081[无敌版]	Darwin 4081 [Invincible]
+GENH/迈克尔杰克逊-月球漫步[修改版说明在压缩包内]	Michael Jackson's Moonwalker [Hack]
+GENH/迈克尔杰克逊-月球漫步[无敌版]	Michael Jackson's Moonwalker [Invincible]
+GENH/送报童[无敌版]	Paperboy [Invincible]
+GENH/重型诺瓦[无敌版]	Heavy Nova [Invincible]
+GENH/铁血战士2[AB键锁血开始键取消]	Predator 2 [Infinite health]
+GENH/闪光之箭[无敌版]	Arrow Flash [Invincible]
+GENH/阿卡斯冒险[无敌版]	Arcus Odyssey [Invincible]
+GENH/阿卡斯冒险[无限血]	Arcus Odyssey [Infinite health]
+GENH/阿拉丁[无限命smd版]	Aladdin [Infinite lives]
+GENH/阿莉莎之龙[无限命]	Alisia Dragoon [Infinite lives]
+GENH/零风战机[无限命暂停方向键换子弹]	Zero Wing [Infinite lives]
+GENH/雷狐[无限命]	Thunder Fox [Infinite lives]
+GENH/雷电传说[无敌版]	Raiden Trad [Invincible]
+GENH/雷霆力量2[无敌版]	Thunder Force II [Invincible]
+GENH/雷霆力量3[无敌版]	Thunder Force III [Invincible]
+GENH/雷霆力量4[无敌版]	Thunder Force IV [Invincible]
+GENH/雷霆力量4[无限命]	Thunder Force IV [Infinite lives]
+GENH/飞马骑士[无敌版]	Phelios [Invincible]
+GENH/饿狼传说[无敌版]	Fatal Fury [Invincible]
+GENH/魂斗罗-铁血军团[无限命]	Contra - Hard Corps [Infinite lives]
+GENH/魔界大法师[修改版]	Demon Realm Sorcerer [Hack]
+GENH/魔神传说[暂停键回血]	Mazin Saga [Health hack]
+GENH/魔鬼克星[无限血开始键加命加钱]	Ghostbusters [Infinite health]
+GENH/龙珠Z-武勇烈传[无限气]	Dragon Ball Z - Buyuu Retsuden [Infinite power]
+GENH/龙珠Z-武勇烈传[贝吉塔隐藏超杀解锁]	Dragon Ball Z - Buyuu Retsuden [Vegeta super unlocked]
+GENH/龙的传人-李小龙传说[无限血]	Dragon - The Bruce Lee Story [Infinite health]
+MASTERSYSTEM/007 决斗	James Bond 007 - The Duel
+MASTERSYSTEM/七喜小子	Fido Dido
+MASTERSYSTEM/中华大仙	Cloud Master (Chuuka Taisen)
+MASTERSYSTEM/侏罗纪公园	Jurassic Park
+MASTERSYSTEM/兰博3	Rambo III
+MASTERSYSTEM/兽王记	Altered Beast
+MASTERSYSTEM/冲破火网	After Burner
+MASTERSYSTEM/出击飞龙1	Strider
+MASTERSYSTEM/出击飞龙2	Strider II
+MASTERSYSTEM/北斗神拳	Black Belt (Fist of the North Star)
+MASTERSYSTEM/吃豆小精灵	Ms. Pac-Man
+MASTERSYSTEM/吸血鬼传说	Legend of the Vampire
+MASTERSYSTEM/吸血鬼复苏	Rise of the Vampire
+MASTERSYSTEM/唐老鸭1	The Lucky Dime Caper - Donald Duck
+MASTERSYSTEM/唐老鸭2	Deep Duck Trouble - Donald Duck
+MASTERSYSTEM/回到未来2	Back to the Future Part II
+MASTERSYSTEM/外星战将	Alien Warlord
+MASTERSYSTEM/太空战斗机	Space Fighter
+MASTERSYSTEM/女警刑事2	Lady Cop 2
+MASTERSYSTEM/孔雀王	SpellCaster (Kujaku Ou)
+MASTERSYSTEM/小原始人1	Chuck Rock
+MASTERSYSTEM/小原始人2	Chuck Rock II - Son of Chuck
+MASTERSYSTEM/异形3	Alien 3
+MASTERSYSTEM/异形战机	R-Type
+MASTERSYSTEM/异形风暴	Alien Storm
+MASTERSYSTEM/强力战机1	Power Strike
+MASTERSYSTEM/强力战机2	Power Strike II
+MASTERSYSTEM/彩虹岛	Rainbow Islands
+MASTERSYSTEM/影舞者	Shadow Dancer
+MASTERSYSTEM/忍者龙剑传	Ninja Gaiden
+MASTERSYSTEM/怒之铁拳2	Streets of Rage II
+MASTERSYSTEM/成龙踢馆	Kung Fu Kid
+MASTERSYSTEM/战场之狼	Mercs
+MASTERSYSTEM/战斧	Golden Axe
+MASTERSYSTEM/所罗门之匙	Solomon's Key
+MASTERSYSTEM/托托世界3	Toto World 3
+MASTERSYSTEM/捉鬼敢死队	Ghostbusters
+MASTERSYSTEM/摩登原始人	The Flintstones
+MASTERSYSTEM/时空战士	Time Soldiers
+MASTERSYSTEM/暴力摩托	Road Rash
+MASTERSYSTEM/机械战警对终结者	RoboCop versus The Terminator
+MASTERSYSTEM/李小龙传奇	Dragon - The Bruce Lee Story
+MASTERSYSTEM/梦幻之星	Phantasy Star
+MASTERSYSTEM/武士之刃	Kenseiden
+MASTERSYSTEM/毁灭公爵	Dynamite Duke
+MASTERSYSTEM/泡泡龙	Bubble Bobble
+MASTERSYSTEM/波斯王子	Prince of Persia
+MASTERSYSTEM/海豚历险记	Ecco the Dolphin
+MASTERSYSTEM/火烈鸟	Flamingo
+MASTERSYSTEM/火线大行动	Line of Fire
+MASTERSYSTEM/热血硬派	Renegade
+MASTERSYSTEM/特别刑事组	Special Criminal Investigation (S.C.I.)
+MASTERSYSTEM/狮子王	The Lion King
+MASTERSYSTEM/猫和老鼠	Tom and Jerry - The Movie
+MASTERSYSTEM/王者之剑	King's Sword
+MASTERSYSTEM/环游世界	Around the World
+MASTERSYSTEM/真宝珠小子	Zhen Bao Zhu Kid
+MASTERSYSTEM/神奇男孩3	Wonder Boy III - The Dragon's Trap
+MASTERSYSTEM/神奇男孩4	Wonder Boy in Monster World
+MASTERSYSTEM/空中魂斗罗	Final Mission
+MASTERSYSTEM/米老鼠 梦幻城堡	Castle of Illusion - Mickey Mouse
+MASTERSYSTEM/米老鼠 王国传说	Legend of Illusion - Mickey Mouse
+MASTERSYSTEM/米老鼠 魔法大陆	Land of Illusion - Mickey Mouse
+MASTERSYSTEM/索尼克1	Sonic the Hedgehog
+MASTERSYSTEM/索尼克2	Sonic the Hedgehog 2
+MASTERSYSTEM/索尼克3	Sonic 3
+MASTERSYSTEM/索尼克4	Sonic 4
+MASTERSYSTEM/红狐冒险	Psycho Fox
+MASTERSYSTEM/终结者1	The Terminator
+MASTERSYSTEM/终结者2 审判日	Terminator 2 - Judgment Day
+MASTERSYSTEM/终结者2 街机	T2 - The Arcade Game
+MASTERSYSTEM/绿巨人	The Incredible Hulk
+MASTERSYSTEM/蒸发密令	Eraser
+MASTERSYSTEM/蓝精灵	The Smurfs
+MASTERSYSTEM/蚯蚓战士	Earthworm Jim
+MASTERSYSTEM/蝙蝠侠	Batman
+MASTERSYSTEM/街头霸王II	Street Fighter II
+MASTERSYSTEM/詹姆斯邦德2	James Bond 2
+MASTERSYSTEM/超人	Superman
+MASTERSYSTEM/超级忍	Super Shinobi
+MASTERSYSTEM/迪克探长	Dick Tracy
+MASTERSYSTEM/送报童	Paperboy
+MASTERSYSTEM/野狼特工队	Operation Wolf
+MASTERSYSTEM/铁头小子	Dynamite Headdy
+MASTERSYSTEM/铁血战士2	Predator 2
+MASTERSYSTEM/铁钩船长	Hook
+MASTERSYSTEM/银行危机	Bank Panic
+MASTERSYSTEM/闪电侠	The Flash
+MASTERSYSTEM/阿历克斯小子 - 奇幻世界大冒险	Alex Kidd in Miracle World
+MASTERSYSTEM/魔界村2	Ghouls 'n Ghosts
+PCENGINECD/1943 改 - 中途岛海战	1943 Kai - Midway Kaisen
+PCENGINECD/P-47 - 自由战士	P-47 - The Freedom Fighter
+PCENGINECD/PC原人	Bonk's Adventure
+PCENGINECD/PC原人 2	Bonk's Revenge
+PCENGINECD/PC原人 3	Bonk 3 - Bonk's Big Adventure
+PCENGINECD/PC电人	Air Zonk (PC Denjin)
+PCENGINECD/Q版沙罗曼蛇	Parodius Da!
+PCENGINECD/兽王记	Altered Beast (Juuouki)
+PCENGINECD/冒险男爵	Adventure Baron
+PCENGINECD/冲破火网 2	After Burner II
+PCENGINECD/凤凰战机	Phoenix Fighter
+PCENGINECD/出击兵蜂	Detana!! TwinBee
+PCENGINECD/刀锋战机	Blade Fighter
+PCENGINECD/功夫大师	China Warrior (The Kung Fu)
+PCENGINECD/哆啦A梦 - 大雄的天方夜谭	Doraemon - Nobita no Dorabian Nights
+PCENGINECD/哆啦A梦 - 迷宫大作战	Doraemon - Meikyuu Daisakusen
+PCENGINECD/地狱小和尚	Bonze Adventure
+PCENGINECD/大旋风	Daisenpuu (Twin Hawk)
+PCENGINECD/大流士战机Alpha	Darius Alpha
+PCENGINECD/大流士战机Plus	Darius Plus
+PCENGINECD/天圣龙	Saint Dragon
+PCENGINECD/太空哈利	Space Harrier
+PCENGINECD/奇奇怪界	KiKi KaiKai
+PCENGINECD/宇宙双鹰	Cosmic Twin Eagles
+PCENGINECD/宇宙巡航机	Gradius
+PCENGINECD/宝石方块	Columns
+PCENGINECD/小蜜蜂 '90	Galaga '90
+PCENGINECD/小魔女	Magical Chase
+PCENGINECD/巴伦巴战机	Barunba
+PCENGINECD/幻想空间	Fantasy Zone
+PCENGINECD/异形弹珠台	Alien Crush
+PCENGINECD/异形战机	R-Type
+PCENGINECD/忍	Shinobi
+PCENGINECD/忍者战士	The Ninja Warriors
+PCENGINECD/忍者龙剑传	Ninja Gaiden (Ninja Ryuukenden)
+PCENGINECD/恐龙女战士	Dinosaur Girl Warrior
+PCENGINECD/恶魔弹珠台	Devil's Crush (Devil Crash)
+PCENGINECD/成龙	Jackie Chan
+PCENGINECD/战斗生命体	Battle Life Form
+PCENGINECD/户外大飚车	OutRun
+PCENGINECD/推波少女	Pushing Girl
+PCENGINECD/新冒险岛	New Adventure Island
+PCENGINECD/旋风战士	Cyclone Warrior
+PCENGINECD/暗黑传说	Legendary Axe II (Ankoku Densetsu)
+PCENGINECD/暴力战机	Violent Soldier
+PCENGINECD/最后的忍道	Ninja Spirit
+PCENGINECD/最终战机	Final Fighter Jet
+PCENGINECD/木匠兄弟	Carpenter Brothers
+PCENGINECD/机甲战士	Mech Warrior
+PCENGINECD/极乐中华大仙	Gokuraku! Chuuka Taisen
+PCENGINECD/桃太郎活剧	Momotarou Katsugeki
+PCENGINECD/梦幻战机	Dream Fighter
+PCENGINECD/欧坦救美	Ordyne
+PCENGINECD/武田信玄	Takeda Shingen
+PCENGINECD/武装刑事	Armed Police
+PCENGINECD/武装编队 	Armed Formation F
+PCENGINECD/死亡之月	Dead Moon
+PCENGINECD/沙罗曼蛇	Salamander
+PCENGINECD/淘金者 - 失落的迷宫	Lode Runner - Lost Labyrinth
+PCENGINECD/炸弹人	Bomberman
+PCENGINECD/炸弹人 '93	Bomberman '93
+PCENGINECD/炸弹人 '94	Bomberman '94
+PCENGINECD/电脑小奇侠	Computer Hero
+PCENGINECD/电脑骑士	Cyber Knight
+PCENGINECD/疾风战机	Aero Blasters (Air Buster)
+PCENGINECD/神武传承	Shinmu Denshou
+PCENGINECD/神鹰一号 2	Shen Ying 1 Part 2
+PCENGINECD/究极虎	Kyuukyoku Tiger (Twin Cobra)
+PCENGINECD/绝对合体	Side Arms - Hyper Dyne
+PCENGINECD/腐尸之屋	Splatterhouse
+PCENGINECD/自卫队员	Self-Defense Soldier
+PCENGINECD/虎之道	Tiger Road
+PCENGINECD/虎胆龙威	Die Hard
+PCENGINECD/蝙蝠侠	Batman
+PCENGINECD/血狼	Bloody Wolf
+PCENGINECD/街头霸王 2	Street Fighter II'
+PCENGINECD/西游记 2	SonSon II
+PCENGINECD/超空战机	Super Air Fighter
+PCENGINECD/超级星际战机	Super Star Soldier
+PCENGINECD/达人王	Tatsujin (Truxton)
+PCENGINECD/迅雷直升机	Thunder Blade
+PCENGINECD/追踪H.Q.	Taito Chase H.Q.
+PCENGINECD/重装机组	Heavy Unit
+PCENGINECD/野狼行动	Operation Wolf
+PCENGINECD/闪灵悍将	Shining Warrior
+PCENGINECD/雷电	Raiden
+PCENGINECD/顽皮龙	Coryoon - Child of Dragon
+PCENGINECD/鸡头霸王	Rooster King
+PCENGINECD/龙魂	Dragon Spirit
+PCENGINECD/龙魂 2	Dragon Saber
+WONDERSWAN/DJ快手	beatmania
+WONDERSWAN/SD高达 G世代1	SD Gundam G Generation
+WONDERSWAN/SD高达 加藤战记 首部曲	SD Gundam Gashapon Senki - Episode 1
+WONDERSWAN/SD高达 激震篇	SD Gundam Emotional Jam
+WONDERSWAN/三京柏青哥机模拟大攻略	Pachinko Simulation
+WONDERSWAN/三国志 I	Sangokushi
+WONDERSWAN/三国志 II	Sangokushi II
+WONDERSWAN/上海	Shanghai
+WONDERSWAN/五子棋登龙门	Gomoku Narabe Touryuumon
+WONDERSWAN/仙界传1	Senkaiden - Houshin Engi
+WONDERSWAN/信长之野望	Nobunaga no Yabou (Nobunaga's Ambition)
+WONDERSWAN/元祖忍者 茶茶丸君	Ganso Jajamaru-kun
+WONDERSWAN/全职猎人 意志的继承者	Hunter X Hunter - Ishi wo Tsugu Mono
+WONDERSWAN/六角拼盘	Hexagon Puzzle
+WONDERSWAN/兽人竞走	Beast Race
+WONDERSWAN/劲上果岭	Nice On
+WONDERSWAN/华尔兹之剑	Sword of the Waltz
+WONDERSWAN/卒业	Sotsugyou (Graduation)
+WONDERSWAN/口袋战士	Pocket Fighter
+WONDERSWAN/口袋撞球	Side Pocket
+WONDERSWAN/名侦探柯南 西之名侦探最大之危机	Meitantei Conan - Nishi no Meitantei Saidai no Kiki!
+WONDERSWAN/名侦探柯南 魔术师之挑战书	Meitantei Conan - Majutsushi no Chousenjou!
+WONDERSWAN/哈姆太郎	Tottoko Hamtarou
+WONDERSWAN/哈罗机器人	Harobots
+WONDERSWAN/大家来海钓	Umi Tsuri ni Ikou!
+WONDERSWAN/太空侵略者	Space Invaders
+WONDERSWAN/奇迹棒球	Wonder Stadium
+WONDERSWAN/奇迹棒球 99	Wonder Stadium '99
+WONDERSWAN/妖符魔界	Demon Talisman World
+WONDERSWAN/子育问答我的天使	Kosodate Quiz - Dokodemo My Angel
+WONDERSWAN/將棋登龙门	Shougi Touryuumon
+WONDERSWAN/徽章战士 独角仙版	Medarot Perfect Edition - Kabuto
+WONDERSWAN/徽章战士 鍬形虫版	Medarot Perfect Edition - Kuwagata
+WONDERSWAN/恋爱时代 海边小夜曲	Kiss Yori... Seaside Serenade
+WONDERSWAN/携帶鱼群探知机	Pocket Fish Finder
+WONDERSWAN/数码宝贝 数位拍档	Digimon - Digital Partner
+WONDERSWAN/数码宝贝冒险02 附属团队	Digimon Adventure 02 - Tag Tamers
+WONDERSWAN/新世纪福音战士 使徒育成	Neon Genesis Evangelion - Shito Ikusei
+WONDERSWAN/新世纪福音战士 使徒育成 汉化版	Neon Genesis Evangelion - Shito Ikusei (Chinese)
+WONDERSWAN/新日本摔角联盟 斗魂烈传	New Japan Pro Wrestling - Toukon Retsuden
+WONDERSWAN/日本职业麻雀联盟公认 彻万	Nihon Pro Mahjong Renmei Kounin - Tetsuman
+WONDERSWAN/时间飞船系列 飞船传说	Time Bokan Series - Bokan Densetsu
+WONDERSWAN/最后冲刺 2000	Final Lap 2000
+WONDERSWAN/最后防线	Last Line of Defense
+WONDERSWAN/格斗料理传说 激斗篇	Bistro Recipe - Gekitou Foodon Battle
+WONDERSWAN/梦幻模拟战	Langrisser Millennium
+WONDERSWAN/森田将棋	Morita Shougi
+WONDERSWAN/洛克人与佛鲁迪 来自未来的挑战者	Rockman & Forte - Mirai kara no Chousensha
+WONDERSWAN/海贼王 目标是海贼王	One Piece - Mezase Kaizoku Ou!
+WONDERSWAN/淘金者	Lode Runner
+WONDERSWAN/混乱齿轮	Chaos Gear
+WONDERSWAN/漩涡 魔咒篇	Uzumaki - Noroi Simulation
+WONDERSWAN/燃烧吧!!职业棒球	Moero!! Pro Yakyuu Rookies
+WONDERSWAN/爆走卡车传说	Bakusou Dekotora Densetsu
+WONDERSWAN/电车 GO! 1	Densha de Go!
+WONDERSWAN/电车 GO! 2	Densha de Go! 2
+WONDERSWAN/看谁在说话	Look Who's Talking
+WONDERSWAN/竞走马育成	Keiba - Racehorse Breeding
+WONDERSWAN/纸牌革命 I	Trump Collection
+WONDERSWAN/纸牌革命 II	Trump Collection 2
+WONDERSWAN/绘图逻辑方块	Drawing Logic
+WONDERSWAN/职业麻雀 极	Pro Mahjong Kiwame
+WONDERSWAN/花札	Hanafuda
+WONDERSWAN/街头舞者	Street Dancer
+WONDERSWAN/装甲部队	Armored Unit
+WONDERSWAN/诞生	Tanjou Debut
+WONDERSWAN/语乐王	Goraku Ou Tango!
+WONDERSWAN/谜王	Nazo Ou
+WONDERSWAN/超时空要塞 真爱之歌	Macross - True Love Song
+WONDERSWAN/超火爆摔跤	Fire Pro Wrestling
+WONDERSWAN/超级机器人大战 精华版	Super Robot Taisen Compact
+WONDERSWAN/超级机器人大战 精华版2 第1部 地上激动篇	Super Robot Taisen Compact 2 - Part 1
+WONDERSWAN/超级机器人大战 精华版2 第2部 宇宙激震篇	Super Robot Taisen Compact 2 - Part 2
+WONDERSWAN/超级机器人大战 精华版2 第3部 银河决战篇	Super Robot Taisen Compact 2 - Part 3
+WONDERSWAN/足球野郎挑战全世界	Soccer Yarou! - Challenge the World
+WONDERSWAN/返家十万里	Return Home 100,000 Miles
+WONDERSWAN/钟楼	Clock Tower
+WONDERSWAN/铁人28号	Tetsujin 28-gou
+WONDERSWAN/铁拳卡片挑战赛	Tekken Card Challenge
+WONDERSWAN/陆行鸟不可思议的迷宫	Chocobo no Fushigi na Dungeon
+WONDERSWAN/领域争夺战	Domain Battle
+WONDERSWAN/风之少年	Klonoa - Moonlight Museum
+WONDERSWAN/魔卡少女樱的不可思议库洛牌	Cardcaptor Sakura - Sakura to Fushigi na Clow Card
+WONDERSWAN/魔法气泡	Puyo Puyo Tsuu
+WONDERSWAN/魔界村	Makaimura (Ghosts 'n Goblins)
+WONDERSWAN/麻雀登龙门	Mahjong Touryuumon
+WONDERSWANCOLOR/DJ快打	beatmania
+WONDERSWANCOLOR/SD高达-U.C.行动	SD Gundam - Operation U.C.
+WONDERSWANCOLOR/SD高达G世纪	SD Gundam G Generation
+WONDERSWANCOLOR/SD高达G世纪-GatherBeat2	SD Gundam G Generation - Gather Beat 2
+WONDERSWANCOLOR/SD高达G世纪-独眼高达	SD Gundam G Generation - Mono-Eye Gundams
+WONDERSWANCOLOR/SD高达加藤战记首部曲	SD Gundam Gashapon Senki - Episode 1
+WONDERSWANCOLOR/SD高达激震篇	SD Gundam Emotional Jam
+WONDERSWANCOLOR/SD高达英雄传-武者传说	SD Gundam Eiyuuden - Musha Densetsu
+WONDERSWANCOLOR/SD高达英雄传-骑士传说	SD Gundam Eiyuuden - Kishi Densetsu
+WONDERSWANCOLOR/七夜怪谈	Ring Infinity
+WONDERSWANCOLOR/三京柏青哥机模拟大攻略	Pachinko Simulation
+WONDERSWANCOLOR/三国志	Sangokushi
+WONDERSWANCOLOR/三国志2	Sangokushi II
+WONDERSWANCOLOR/三毛猫福尔摩斯-幽灵恐慌	Mikeneko Holmes - Ghost Panic
+WONDERSWANCOLOR/与你同在	With You - Mitsumete Itai
+WONDERSWANCOLOR/东京魔人学园-符咒封魔录	Tokyo Majin Gakuen - Fuju Houroku
+WONDERSWANCOLOR/东风庄	Tonpuusou
+WONDERSWANCOLOR/丸町战神-回归地球	Marumachi - Return to Earth
+WONDERSWANCOLOR/五目登龙门	Gomoku Narabe Touryuumon
+WONDERSWANCOLOR/仓鼠3-藏红花	Dokodemo Hamster 3 - Odekake Saffron
+WONDERSWANCOLOR/仙界传-封神演义	Senkaiden - Houshin Engi
+WONDERSWANCOLOR/俄罗斯方块	Tetris
+WONDERSWANCOLOR/信长之野望	Nobunaga no Yabou (Nobunaga's Ambition)
+WONDERSWANCOLOR/元祖忍者茶茶丸君	Ganso Jajamaru-kun
+WONDERSWANCOLOR/全职猎人-引导者	Hunter X Hunter - Michibikareshi Mono
+WONDERSWANCOLOR/全职猎人-抉择	Hunter X Hunter - Sorezore no Ketsui
+WONDERSWANCOLOR/全职猎人-贪婪岛	Hunter X Hunter - Greed Island
+WONDERSWANCOLOR/六角拼盘	Hexagon Puzzle
+WONDERSWANCOLOR/兽人竞走	Beast Race
+WONDERSWANCOLOR/前线任务	Front Mission
+WONDERSWANCOLOR/动感娃娃	Dynamic Dolls
+WONDERSWANCOLOR/劲上果岭	Nice On
+WONDERSWANCOLOR/半熟英雄	Hanjuku Hero
+WONDERSWANCOLOR/华尔兹之剑	Sword of the Waltz
+WONDERSWANCOLOR/卒业	Sotsugyou (Graduation)
+WONDERSWANCOLOR/南梦宫超级大战	Namco Super Wars
+WONDERSWANCOLOR/口袋上海	Shanghai Pocket
+WONDERSWANCOLOR/口袋战士	Pocket Fighter
+WONDERSWANCOLOR/口袋谜王	Nazo Ou Pocket
+WONDERSWANCOLOR/另一个天堂-记忆中的日子	Another Heaven - Memory of Those Days
+WONDERSWANCOLOR/名侦探柯南-西之名侦探 最大之危机!	Meitantei Conan - Nishi no Meitantei Saidai no Kiki!
+WONDERSWANCOLOR/名侦探柯南-魔术师之挑战书	Meitantei Conan - Majutsushi no Chousenjou!
+WONDERSWANCOLOR/名侦探柯南-黄昏的公主	Meitantei Conan - Yuugure no Oujo
+WONDERSWANCOLOR/命运之卡牌X	X - Card of Fate
+WONDERSWANCOLOR/哆啦A梦	Doraemon
+WONDERSWANCOLOR/哈罗机器人	Harobots
+WONDERSWANCOLOR/噗呦噗呦	Puyo Puyo Tsuu
+WONDERSWANCOLOR/圣斗士星矢-黄金传说完结篇	Saint Seiya - Ougon Densetsu-hen Perfect Edition
+WONDERSWANCOLOR/大家来海钓	Umi Tsuri ni Ikou!
+WONDERSWANCOLOR/太空侵略者	Space Invaders
+WONDERSWANCOLOR/奇迹棒球	Wonder Stadium
+WONDERSWANCOLOR/奇迹棒球99	Wonder Stadium '99
+WONDERSWANCOLOR/奥特曼-光之国的使者	Ultraman - Hikari no Kuni no Shisha
+WONDERSWANCOLOR/妖精战士-机神复活	Fairy Warrior - Machine God Revival
+WONDERSWANCOLOR/子育问答-我的天使	Kosodate Quiz - Dokodemo My Angel
+WONDERSWANCOLOR/宇宙战舰大和号-剧场版	Uchuu Senkan Yamato (Space Battleship Yamato)
+WONDERSWANCOLOR/将棋登龙门	Shougi Touryuumon
+WONDERSWANCOLOR/巫术1-疯狂的王者之证	Wizardry - Proving Grounds of the Mad Overlord
+WONDERSWANCOLOR/幻想魔传最游记-阳炎之所	Gensoumaden Saiyuki Retribution
+WONDERSWANCOLOR/彩虹岛	Rainbow Islands - Putty's Party
+WONDERSWANCOLOR/恋爱时代-海边小夜曲	Kiss Yori... Seaside Serenade
+WONDERSWANCOLOR/战斧	Golden Axe
+WONDERSWANCOLOR/携帶声纳	Handy Sonar
+WONDERSWANCOLOR/播种鸟	Tane wo Maku Tori
+WONDERSWANCOLOR/数回	Slither Link
+WONDERSWANCOLOR/数字伴侣	Digital Partner
+WONDERSWANCOLOR/数码兽大冒险02-黑暗驯兽师	Digimon Adventure 02 - Dark Tamers
+WONDERSWANCOLOR/数码宝贝	Digital Monster
+WONDERSWANCOLOR/数码宝贝大冒险-阳极版	Digimon Adventure - Anode Tamer
+WONDERSWANCOLOR/数码宝贝大冒险-阴极版	Digimon Adventure - Cathode Tamer
+WONDERSWANCOLOR/数码暴龙	Digital Monster
+WONDERSWANCOLOR/数码暴龙-D计划	Digimon - D-Project
+WONDERSWANCOLOR/数码暴龙-独角龙兽	Digimon - Monodramon
+WONDERSWANCOLOR/数码暴龙冒险02-D1驯兽师	Digimon Adventure 02 - D1 Tamers
+WONDERSWANCOLOR/数码暴龙卡片游戏	Digimon Card Game
+WONDERSWANCOLOR/数码暴龙无限地带-战斗之魂	Digimon Frontier - Battle Spirit
+WONDERSWANCOLOR/数码暴龙驯兽师-勇气	Digimon Tamers - Brave Tamer
+WONDERSWANCOLOR/数码暴龙驯兽师-旋律	Digimon Tamers - Digimon Medley
+WONDERSWANCOLOR/新世纪福音战士-使徒育成	Neon Genesis Evangelion - Shito Ikusei
+WONDERSWANCOLOR/新日本职业摔跤斗魂烈传	New Japan Pro Wrestling - Toukon Retsuden
+WONDERSWANCOLOR/日本职业麻雀联盟公认彻万	Nihon Pro Mahjong Renmei Kounin - Tetsuman
+WONDERSWANCOLOR/星辰战士-星空大地的使者	Star Hearts - Hoshi to Daichi no Shisha
+WONDERSWANCOLOR/最后冲刺2000	Final Lap 2000
+WONDERSWANCOLOR/最后的生存者	Last Alive
+WONDERSWANCOLOR/最后防线	Last Line of Defense
+WONDERSWANCOLOR/最终幻想	Final Fantasy
+WONDERSWANCOLOR/最终幻想2	Final Fantasy II
+WONDERSWANCOLOR/最终幻想4	Final Fantasy IV
+WONDERSWANCOLOR/最终的方程式GT	Final Lap Special - GT & Formula Machine
+WONDERSWANCOLOR/机动战士高达-基连的野望特别篇-苍星之霸者	Gundam - Giren no Yabou - Aoki Hoshi no Hasha
+WONDERSWANCOLOR/机动战士高达SEED 命运	Mobile Suit Gundam SEED Destiny
+WONDERSWANCOLOR/机动战士高达Vol.1-Side7	Mobile Suit Gundam Vol. 1 - Side 7
+WONDERSWANCOLOR/机动战士高达Vol.2-查布罗	Mobile Suit Gundam Vol. 2 - Jaburo
+WONDERSWANCOLOR/机动战士高达Vol.3-吉姆富士急版	Mobile Suit Gundam Vol. 3
+WONDERSWANCOLOR/机器人大战3	Super Robot Taisen Compact 3
+WONDERSWANCOLOR/格闘料理伝説	Bistro Recipe - Gekitou Foodon Battle
+WONDERSWANCOLOR/格雷斯塔战记	Battle of Gresta
+WONDERSWANCOLOR/梦幻模拟战	Langrisser Millennium
+WONDERSWANCOLOR/森田将棋	Morita Shougi
+WONDERSWANCOLOR/泡泡龙	Puzzle Bobble
+WONDERSWANCOLOR/波甘传说	Time Bokan Series - Bokan Densetsu
+WONDERSWANCOLOR/洛克人	Rockman EXE
+WONDERSWANCOLOR/洛克人EXE-N1战斗	Rockman EXE N1 Battle
+WONDERSWANCOLOR/浪漫沙加	Romancing SaGa
+WONDERSWANCOLOR/海贼王-目标是海贼王	One Piece - Mezase Kaizoku Ou!
+WONDERSWANCOLOR/海贼王TV版-乔巴的珍宝岛传奇	One Piece - Chopper no Daibouken
+WONDERSWANCOLOR/海贼王TV版-天鹅角斗场	One Piece - Grand Battle Swan Colosseum
+WONDERSWANCOLOR/海贼王TV版-彩虹岛传说	One Piece - Niji no Shima Densetsu
+WONDERSWANCOLOR/海贼王TV版-财宝大战	One Piece - Treasure Wars
+WONDERSWANCOLOR/海贼王TV版-财宝大战2	One Piece - Treasure Wars 2
+WONDERSWANCOLOR/淘金者	Lode Runner
+WONDERSWANCOLOR/混乱齿轮	Chaos Gear
+WONDERSWANCOLOR/漩涡-电视怪奇篇	Uzumaki - Denshi Kaiki Hen
+WONDERSWANCOLOR/漩涡-魔咒篇	Uzumaki - Noroi Simulation
+WONDERSWANCOLOR/火影忍者-木叶忍法贴	Naruto - Konoha Ninpouchou
+WONDERSWANCOLOR/火爆职业摔角	Fire Pro Wrestling
+WONDERSWANCOLOR/炼金术士玛莉艾莉两人的工作室	Marie & Elie - Futari no Atelier
+WONDERSWANCOLOR/燃烧野球	Moero!! Pro Yakyuu Rookies
+WONDERSWANCOLOR/爆走卡车传说	Bakusou Dekotora Densetsu
+WONDERSWANCOLOR/犬夜叉戈薇的战国日记	Inuyasha - Kagome no Sengoku Nikki
+WONDERSWANCOLOR/犬夜叉戈薇的梦日记	Inuyasha - Kagome no Yume Nikki
+WONDERSWANCOLOR/犬夜叉风云残卷	Inuyasha - Fuuun Emaki
+WONDERSWANCOLOR/狂热节拍	beatmania
+WONDERSWANCOLOR/狂钓黑巴斯	Black Bass Fishing
+WONDERSWANCOLOR/猎人X猎人-抉择	Hunter X Hunter - Sorezore no Ketsui
+WONDERSWANCOLOR/电车Go!	Densha de Go!
+WONDERSWANCOLOR/电车Go!2	Densha de Go! 2
+WONDERSWANCOLOR/疯狂爬梯者	Crazy Climber
+WONDERSWANCOLOR/百变卡牌	Card Mix
+WONDERSWANCOLOR/磁力方块	Mingle Magnet
+WONDERSWANCOLOR/神奇天鹅-机器人控制	Robot Works
+WONDERSWANCOLOR/秋之回忆	Memories Off Festa
+WONDERSWANCOLOR/移动奇迹之门	Mobile WonderGate
+WONDERSWANCOLOR/竞走马育成竞马	Keiba - Racehorse Breeding
+WONDERSWANCOLOR/筋肉人二世-梦之赛	Kinnikuman II-Sei - Dream Tag Match
+WONDERSWANCOLOR/筋肉人二世-超人圣战史	Kinnikuman II-Sei - Choujin Seisenshi
+WONDERSWANCOLOR/紙牌革命-混合卓上纸牌	Trump Collection - Table Mix
+WONDERSWANCOLOR/索罗邦	Soroban Gu
+WONDERSWANCOLOR/纸牌革命2	Trump Collection 2
+WONDERSWANCOLOR/线条方块	Gunpey
+WONDERSWANCOLOR/线脑	Sennou Millennium
+WONDERSWANCOLOR/经典高尔夫	Wonder Classic
+WONDERSWANCOLOR/绘图逻辑方块	Drawing Logic
+WONDERSWANCOLOR/罪恶装备	Guilty Gear Petit
+WONDERSWANCOLOR/罪恶装备2	Guilty Gear Petit 2
+WONDERSWANCOLOR/职业麻雀极	Pro Mahjong Kiwame
+WONDERSWANCOLOR/花式撞球	Side Pocket
+WONDERSWANCOLOR/花札	Hanafuda
+WONDERSWANCOLOR/落雀	Rakujan
+WONDERSWANCOLOR/蓝天之翼	Blue Wing Blitz
+WONDERSWANCOLOR/街头舞者	Street Dancer
+WONDERSWANCOLOR/装甲部队	Armored Unit
+WONDERSWANCOLOR/诞生	Tanjou Debut
+WONDERSWANCOLOR/语乐王	Goraku Ou Tango!
+WONDERSWANCOLOR/超兄贵男之魂札	Chou Aniki - Otoko no Tamafuda
+WONDERSWANCOLOR/超时空要塞-真爱之歌	Macross - True Love Song
+WONDERSWANCOLOR/超级机器人大战-精华版	Super Robot Taisen Compact
+WONDERSWANCOLOR/超级机器人大战精华篇	Super Robot Taisen Compact (Color)
+WONDERSWANCOLOR/超级机器人大战精华篇2-第1部-地上激动篇	Super Robot Taisen Compact 2 - Part 1
+WONDERSWANCOLOR/超级机器人大战精华篇2-第2部-宇宙激振篇	Super Robot Taisen Compact 2 - Part 2
+WONDERSWANCOLOR/超级机器人大战精华篇2-第3部-银河决战篇	Super Robot Taisen Compact 2 - Part 3
+WONDERSWANCOLOR/足球野郎挑战全世界	Soccer Yarou! - Challenge the World
+WONDERSWANCOLOR/趴趴熊方块	Tare Panda no Gunpey
+WONDERSWANCOLOR/路行鸟之不可思议之迷宫	Chocobo no Fushigi na Dungeon
+WONDERSWANCOLOR/返家十万里	Return Home 100,000 Miles
+WONDERSWANCOLOR/连锁翻翻乐	Chain Flip
+WONDERSWANCOLOR/通灵王-未来的意志	Shaman King - Asu e no Ishi
+WONDERSWANCOLOR/速降齿轮涡轮-齿轮冠军联赛	Gekitou! Crush Gear Turbo - Gear Champion League
+WONDERSWANCOLOR/金属机器人战记完美版-独角仙版	Medarot Perfect Edition - Kabuto
+WONDERSWANCOLOR/金属机器人战记完美版-锹形虫版	Medarot Perfect Edition - Kuwagata
+WONDERSWANCOLOR/钻地小子	Mr. Driller
+WONDERSWANCOLOR/铁人28号	Tetsujin 28-gou
+WONDERSWANCOLOR/铁拳卡片挑战赛	Tekken Card Challenge
+WONDERSWANCOLOR/闪光恋人	Flash Koibito-kun
+WONDERSWANCOLOR/陆行鸟大冒险	Chocobo Adventure
+WONDERSWANCOLOR/随身仓鼠	Dokodemo Hamster
+WONDERSWANCOLOR/预想进化论	Yosou Shinkaron
+WONDERSWANCOLOR/领域争夺战	Domain Battle
+WONDERSWANCOLOR/骰子	XI [sai] Little
+WONDERSWANCOLOR/高达MSVS	Mobile Suit Gundam MSVS
+WONDERSWANCOLOR/魔卡少女樱	Cardcaptor Sakura
+WONDERSWANCOLOR/魔法方块大战	Magic Block Battle
+WONDERSWANCOLOR/魔界塔士沙加	Makai Toushi SaGa (The Final Fantasy Legend)
+WONDERSWANCOLOR/魔界村	Makaimura (Ghosts 'n Goblins)
+WONDERSWANCOLOR/麻雀登龙门	Mahjong Touryuumon
+WONDERSWANCOLOR/黑暗之眼-战斗之门	Dark Eyes - Battle Gate
+WONDERSWANCOLOR/龙珠	Dragon Ball
+n64/WWF世界摔跤联盟 狂热摔跤2000(美版)	WWF WrestleMania 2000
+n64/山脊赛车	Ridge Racer 64
+n64/马里奥医生64	Dr. Mario 64
+nes/DJ-Boy(美版)	DJ Boy
+nes/FC原人(美版)	Bonk's Adventure
+nes/JUMP天国美版(加其夫天国与地狱美版)	Jump Heaven
+nes/STED-惑星之野望(美版)	STED
+nes/UFO飞碟(中东战争美版 联合大作战美版)	UFO
+nes/USA冰上曲棍球	USA Ice Hockey
+nes/七宝奇谋2(美版)	The Goonies II
+nes/万王之王美版(王中王美版)	King of Kings
+nes/不动明王传(美版)	Demon Sword
+nes/不可思议的海-莱利娅(美版)	The Mysterious Sea
+nes/义龟报恩美版(乌龟报恩美版)	Xexyz
+nes/人间兵器(美版)	Code Name - Viper
+nes/仿魔之刻(美版)	Demon Hour
+nes/光荣三国志(美版)	Romance of the Three Kingdoms
+nes/光荣三国志2(美版)	Romance of the Three Kingdoms II
+nes/兔宝宝历险记(美版)	The Bugs Bunny Birthday Blowout
+nes/全美职业篮球(美版)	All-Pro Basketball
+nes/兵蜂2(美版)	Stinger (TwinBee 2)
+nes/兵蜂3(美版)	TwinBee 3
+nes/凯蒂猫气球世界美版(Q版气球世界美版)	Hello Kitty World
+nes/勇者斗恶龙(美版)	Dragon Warrior
+nes/勇者斗恶龙2(美版)	Dragon Warrior II
+nes/勇者斗恶龙3(美版)	Dragon Warrior III
+nes/勇者斗恶龙4(美版)	Dragon Warrior IV
+nes/北斗之拳(美版)	Fist of the North Star
+nes/双截龙4(美版)	Double Dragon IV
+nes/古巴战士美版(革命英雄美版)	Guerrilla War
+nes/合金装备美版(燃烧战车美版)	Metal Gear
+nes/合金装备美版燃烧战车美版(U)	Metal Gear (U)
+nes/吞食天地(美版)	Destiny of an Emperor
+nes/吞食天地2-诸葛孔明传(美版)	Destiny of an Emperor II
+nes/哥斯拉(美版)	Godzilla - Monster of Monsters!
+nes/哥斯拉2(美版)	Godzilla 2 - War of the Monsters
+nes/嘉蒂外传(美版)	Jia Di Gaiden
+nes/回到未来(美版)	Back to the Future
+nes/国王骑士(美版)	King's Knight
+nes/圣铃传说(美版)	Little Samson
+nes/圣铃传说(美版)(U)	Little Samson (U)
+nes/地底大作战美版(地底战记美版)	Underground Battle
+nes/地狱极乐丸(美版)	Kabuki - Quantum Fighter
+nes/坏马利森林美版(瓦里奥森林美版)	Wario's Woods
+nes/大力工头-阿源君(美版)	Hammerin' Harry
+nes/大富翁桌棋(美版)	Monopoly
+nes/大眼蛙方块(美版)	Keroppi Blocks
+nes/大航海时代(美版)	Uncharted Waters
+nes/天使之翼美版(足球小将美版)	Tecmo Cup Soccer Game (Captain Tsubasa)
+nes/天神之剑(美版)	Sword of the Heavenly God
+nes/头脑战舰(美版)	Zunou Senkan Galg
+nes/奥林匹斯之战(美版)	The Battle of Olympus
+nes/奥运会(美版)	Track & Field
+nes/奥运会(美版)(U)	Track & Field (U)
+nes/奥运会2(美版)	Track & Field II
+nes/奥运会2(美版)(U)	Track & Field II (U)
+nes/孤独战士(美版)	Lone Warrior
+nes/家庭游戏-艺术体操训练美版(韵律体操美版)	Dance Aerobics
+nes/小美人鱼(美版)	The Little Mermaid
+nes/小魔怪2美版(大耳鼠2美版)	Gremlins 2 - The New Batch
+nes/希特勒复活美版(希魔复活美版 暗杀希特勒美版)	Bionic Commando
+nes/帽子方块(美版)	Hatris
+nes/彩虹之路美版	Rainbow Road
+nes/影子传说(美版)	The Legend of Kage
+nes/忍者刑警(美版)	Wrath of the Black Manta
+nes/忍者神龟(美版)	Teenage Mutant Ninja Turtles
+nes/忍者神龟2(美版)	Teenage Mutant Ninja Turtles II - The Arcade Game
+nes/忍者龙剑传(另一美版)	Ninja Gaiden (Alt)
+nes/忍者龙剑传(美版)	Ninja Gaiden
+nes/忍者龙剑传2(美版)	Ninja Gaiden II - The Dark Sword of Chaos
+nes/忍者龙剑传3(美版)	Ninja Gaiden III - The Ancient Ship of Doom
+nes/忍者龙牙(美版)	Ninja Crusaders
+nes/快杰洋枪(美版)	Kid Niki - Radical Ninja
+nes/怒2(美版)	Ikari Warriors II - Victory Road
+nes/怒3(美版)	Ikari Warriors III - The Rescue
+nes/恶魔城(美版)	Castlevania
+nes/恶魔城2(美版)	Castlevania II - Simon's Quest
+nes/恶魔城3(美版)	Castlevania III - Dracula's Curse
+nes/成龙(美版)	Jackie Chan's Action Kung Fu
+nes/战场之狼(美版)	Commando
+nes/所罗门之匙(美版)	Solomon's Key
+nes/所罗门之匙2(美版)	Fire 'n Ice (Solomon's Key 2)
+nes/描绘卫门美版(设计卫门美版)	Dezaemon
+nes/斗者挽歌(美版)	Trojan
+nes/新F1赛车(美版)	New F1 Race
+nes/新人类(美版)	Adventures of Dino Riki
+nes/新西兰故事(美版)	Kiwi Kraze (The New Zealand Story)
+nes/方块美版(俄罗斯方块美版)	Tetris
+nes/星之卡比美版(星之泉精灵物语美版)	Kirby's Adventure
+nes/最终任务另一个美版(空中魂斗罗另一个美版)	S.C.A.T. (Final Mission) (Alt)
+nes/最终任务美版(空中魂斗罗美版)	S.C.A.T. (Final Mission)
+nes/最终幻想(另一个美版)	Final Fantasy (Alt)
+nes/最终幻想2(另一个美版)	Final Fantasy II (Alt)
+nes/最终幻想3美版(太空战士3美版)	Final Fantasy III
+nes/月光宝石(美版)	Moon Crystal
+nes/未来小子(美版)	Future Kid
+nes/未来战士(美版)	The Terminator
+nes/未来战士(美版)(2)	The Terminator (2)
+nes/机器猫小叮当冒险RPG(美版)	Doraemon RPG
+nes/武田信玄(美版)	Shingen the Ruler
+nes/汤姆索亚大冒险(美版)	The Adventures of Tom Sawyer
+nes/沙漠之狐(美版)	Desert Commander
+nes/沙罗曼蛇(美版)	Life Force (Salamander)
+nes/法利亚(美版)	Faria
+nes/洛克人(美版)	Mega Man
+nes/洛克人2(美版)	Mega Man 2
+nes/洛克人3(美版)	Mega Man 3
+nes/洛克人4(美版)	Mega Man 4
+nes/洛克人5(美版)	Mega Man 5
+nes/洛克人6(美版)	Mega Man 6
+nes/深入地底4-黑暗妖术师(美版)	Deep Dungeon IV - Kuro no Youjutsushi
+nes/游园地(美版)	Amusement Park
+nes/火暴拉力赛车(美版)	Hot Rally
+nes/火炎之纹章外传美版(圣火徽章外传美版)	Fire Emblem Gaiden
+nes/火炮(美版)	Artillery
+nes/灵幻道士(美版)	Phantom Fighter
+nes/炸弹之王(美版)	Robo Warrior (Bomber King)
+nes/炸弹人2(美版)	Bomberman II
+nes/热血新记录(美版)	Crash 'n the Boys - Street Challenge
+nes/热血新记录美版	Crash 'n the Boys - Street Challenge (Alt)
+nes/热血时代剧美版 (J)	Kunio-kun no Jidaigeki (Downtown Special) (J)
+nes/热血时代剧美版(热血道中记美版)	Kunio-kun no Jidaigeki (Downtown Special)
+nes/热血曲棍球美版(J)	Ike Ike! Nekketsu Hockey-bu (J)
+nes/热血曲棍球美版(热血冰球美版)	Ike Ike! Nekketsu Hockey-bu
+nes/热血格斗传说(美版)	Nekketsu Kakutou Densetsu
+nes/热血格斗传说美版(J)	Nekketsu Kakutou Densetsu (J)
+nes/热血物语(美版)	River City Ransom
+nes/热血硬派(美版)	Renegade
+nes/热血硬派美版	Renegade (Alt)
+nes/热血足球2美版	Kunio-kun no Nekketsu Soccer League (Alt)
+nes/热血足球2美版(热血联盟足球美版)	Kunio-kun no Nekketsu Soccer League
+nes/热血高校躲避球(美版)	Super Dodge Ball
+nes/爱天使(Q太郎美版)	Chubby Cherub
+nes/独粒宝石(黑杰克美版)	Blackjack
+nes/电击作战(美版)	Clash at Demonhead
+nes/白狮子传说(美版)	Legend of the Ghost Lion
+nes/究极虎(美版)	Twin Cobra
+nes/穿长靴的猫(美版)	Puss 'n Boots - Pero's Great Adventure
+nes/突然君(美版)	Amagon
+nes/精致之城美版(城堡探险美版)	Castlequest
+nes/纽约大拳猫(美版)	New York Nyankies
+nes/经典大金刚(大金刚JR美版)	Donkey Kong Classics
+nes/维纳斯战记美版(金星战记美版)	Venus Senki
+nes/耀奇的饼干美版(耀奇蛋糕美版)	Yoshi's Cookie
+nes/花式撞球(美版)	Side Pocket
+nes/萨尔达传说(美版)	The Legend of Zelda
+nes/萨尔达传说2(美版)	Zelda II - The Adventure of Link
+nes/西游记2(美版)	Whomp 'Em
+nes/赌神(美版)	God of Gamblers
+nes/赤影战士(另一个美版)	Shadow of the Ninja (Alt)
+nes/赤影战士美版(水上魂斗罗美版)	Shadow of the Ninja
+nes/赤色要塞(美版)	Jackal
+nes/超人狼战记(美版)	Werewolf - The Last Warrior
+nes/超惑星战记美版(超行星战记美版)	Blaster Master
+nes/超级中国拳2美版(超级中国人2美版)	Little Ninja Brothers
+nes/超级中国拳美版(超级中国人美版)	Kung-Fu Heroes
+nes/超级乌鸦天狗(美版)	Super Karasu Tengu
+nes/超级厨师美版(天才厨师美版)	Panic Restaurant
+nes/超级奥林匹克美版(金牌奥运美版)	Gold Medal Challenge '92
+nes/超级水管工3 hack(美版)	Super Mario Bros. 3 (Hack)
+nes/超级水管工USA	Super Mario Bros. 2 (USA)
+nes/超级水管工兄弟 无敌版(美版)	Super Mario Bros. [Invincible]
+nes/超级水管工全明星(美版)	Super Mario All-Stars
+nes/超级水管工加难版V6.3(美版)	Super Mario Bros. [Hard V6.3]
+nes/超级羽毛球(美版)	Super Badminton
+nes/超级马里奥USA	Super Mario USA
+nes/足球Goal!2(美版)	Goal! Two
+nes/迷宫组曲(美版)	Milon's Secret Castle
+nes/重装机兵(美版)	Metal Max
+nes/金块美版(淘金者美版)	Lode Runner
+nes/阿尔法任务(即ASO战机美版)	Alpha Mission
+nes/阿拉伯之梦美版	The Magic of Scheherazade
+nes/青蛙大冒险美版(大眼蛙大冒险美版)	Kero Kero Keroppi no Daibouken
+nes/青蛙大冒险美版2(大眼蛙大冒险美版2)	Kero Kero Keroppi no Daibouken 2
+nes/顽皮狗(美版)	Naughty Dog
+nes/顽皮狗(美版)(U)	Naughty Dog (U)
+nes/领土之战美版(领国战役美版)	Territory War
+nes/飞龙之拳(美版)	Flying Dragon - The Secret Scroll
+nes/飞龙之拳4(美版)	Hiryuu no Ken IV
+nes/饿狼传说2(美版)	Fatal Fury 2
+nes/香蕉王子大冒险(美版)	Banana Prince
+nes/高桥名人的冒险岛(美版)	Adventure Island
+nes/高桥名人的冒险岛2(美版)	Adventure Island II
+nes/高桥名人的冒险岛3(美版)	Adventure Island 3
+nes/高桥名人的冒险岛4(美版)	Adventure Island IV
+nes/鬼屋冒险(美版)	Haunted House Adventure
+nes/鬼屋冒险美版	Haunted House Adventure (Alt)
+nes/魂斗罗2美版	Super C (Contra 2)
+nes/魂斗罗美版	Contra
+nes/魔天童子(美版)	The Krion Conquest
+nes/魔女小红帽(美版)	Little Red Hood
+nes/魔女小红帽(美版)(U)	Little Red Hood (U)
+nes/魔界村(美版)	Ghosts 'n Goblins
+nes/鳄鱼先生(美版)	Mr. Crocodile
+nes/龙之军团美版(龙之城堡美版)	Castle of Dragon (Dragon Unit)
+nes/龙之忍者(美版)	Bad Dudes (Dragon Ninja)
+nes/龙珠-神龙之迷(美版)	Dragon Power (Dragon Ball)
+psp/战神 奥林匹斯之链	God of War - Chains of Olympus
+psp/战神斯巴达之魂	God of War - Ghost of Sparta
