@@ -1,8 +1,8 @@
 #!/bin/bash
 # Compila il menu e i programmi per N64, PSP e Dreamcast.
 set -e
-cd "$(dirname "$0")"; export PATH=$PWD/strumenti:$PATH
-mkdir -p uscita/n64; U=../uscita
+cd "$(dirname "$0")"; export PATH=$PWD/tools:$PATH
+mkdir -p output/n64; U=../output
 ( cd menu
   m27cc -O2 -w -static -s gui.c ui.c plat.c -lm -lpthread -o $U/m27_menu
   m27cc -O2 -w -DREMOTE -c play.c -o $U/play_3d.o
@@ -23,5 +23,5 @@ X="-Wl,--hash-style=sysv,-dynamic-linker,/system/bin/linker,-z,norelro -s"
   for t in GFX:gfx AUDIO:audio INPUT:input; do
     $G -w -fPIC -fvisibility=hidden -shared -nostdlib -D${t%%:*} n64plug.c -L $L -lgcc -Wl,-soname,m27n64_${t#*:}.so $X -o $U/n64/m27n64_${t#*:}.so
   done )
-rm -r uscita/play_3d.o uscita/stub
-ls -l uscita
+rm -r output/play_3d.o output/stub
+ls -l output

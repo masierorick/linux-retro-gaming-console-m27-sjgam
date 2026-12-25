@@ -37,7 +37,7 @@ Deve comparire una riga con `Vid=0x2207,Pid=0x310b` e `Loader`.
 Copia il contenuto della console (sola lettura):
 
 ```bash
-cd 1_sblocco
+cd 1_unlock
 sudo python3 m27_dump.py --system
 ```
 
@@ -64,7 +64,7 @@ Per annullare, prima di qualsiasi altra modifica a `/system`: `sudo python3 m27_
 ## 3. Attiva ADB
 
 1. Spegni la console e metti la microSD nel PC.
-2. Copia nella cartella principale della scheda i due file di `1_sblocco/microsd/`: `m27_boot.sh` e `m27_adb.ko`.
+2. Copia nella cartella principale della scheda i due file di `1_unlock/microsd/`: `m27_boot.sh` e `m27_adb.ko`.
 3. Rimetti la scheda, accendi la console e collega il cavo USB.
 4. Aspetta circa un minuto, poi:
 
@@ -142,7 +142,7 @@ I giochi vanno in `roms/` sulla microSD, nelle cartelle originali:
 `nes FC nesh snes sfc megadrive genesis GENH MASTERSYSTEM gamegear gb gbc gba GBAH arcade cps1 cps2 cps3 fbneo mame psx n64 psp DREAMCAST pcengine PCENGINECD NGP ngpc WONDERSWAN WONDERSWANCOLOR atari2600 atari5200 atari7800 atarilynx DOS`
 
 - Le copertine stanno in `roms/SISTEMA/images/`, con lo stesso nome del gioco. Le icone dei sistemi si leggono da `iroms/`, già presente sulla scheda originale.
-- I giochi con il nome del file in cinese o giapponese compaiono con il titolo inglese: prima da `sorgenti/menu/titoli.txt`, poi dal `gamelist.xml` della cartella. I file non vengono rinominati. Una parte dei titoli è incerta: le correzioni sono benvenute.
+- I giochi con il nome del file in cinese o giapponese compaiono con il titolo inglese: prima da `source/menu/titoli.txt`, poi dal `gamelist.xml` della cartella. I file non vengono rinominati. Una parte dei titoli è incerta: le correzioni sono benvenute.
 - I BIOS vanno in `/data/local/m27/bios`: `sudo adb push FILE /data/local/m27/bios/`
 - Salvataggi: `/data/local/m27/salvataggi`; PSP: `/data/local/m27/psp`
 - Luci intorno ai joystick: Impostazioni → Luci dei joystick (Sì / No). L'hardware permette solo acceso o spento.

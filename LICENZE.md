@@ -26,7 +26,7 @@ I programmi in `2_linux/console/` contengono emulatori di altri autori. **Alcuni
 | `m27_a78` | ProSystem | GPL-2.0 |
 | `m27_dos` | DOSBox Pure | GPL-2.0 |
 
-I testi completi sono in `licenze/`. Versione esatta e indirizzo dei sorgenti di ogni emulatore sono in `sorgenti/emulatori.txt`; `sorgenti/compila_emulatori.sh` li scarica e li ricompila. Nessun emulatore è stato modificato.
+I testi completi sono in `licenses/`. Versione esatta e indirizzo dei sorgenti di ogni emulatore sono in `source/emulatori.txt`; `source/compila_emulatori.sh` li scarica e li ricompila. Nessun emulatore è stato modificato.
 
 Non sono inclusi, ma presi durante l'installazione:
 
@@ -47,4 +47,4 @@ Traduzione di cortesia, senza valore legale: fa fede il testo inglese in [LICENS
 >
 > IL SOFTWARE È FORNITO "COSÌ COM'È", SENZA GARANZIE DI ALCUN TIPO, ESPLICITE O IMPLICITE, COMPRESE TRA L'ALTRO LE GARANZIE DI COMMERCIABILITÀ, DI IDONEITÀ A UN FINE PARTICOLARE E DI NON VIOLAZIONE DI DIRITTI ALTRUI. IN NESSUN CASO GLI AUTORI O I TITOLARI DEL COPYRIGHT SARANNO RESPONSABILI PER RECLAMI, DANNI O ALTRE RESPONSABILITÀ, DERIVANTI DA CONTRATTO, ILLECITO O ALTRO, CAUSATI DAL SOFTWARE, DAL SUO USO O DA ALTRE OPERAZIONI CON IL SOFTWARE, O AD ESSI COLLEGATI.
 
-Questa licenza vale solo per il codice originale del progetto. Emulatori, font e altre parti di terzi mantengono le proprie licenze, i cui testi in `licenze/` sono nella lingua originale.
+Questa licenza vale solo per il codice originale del progetto. Emulatori, font e altre parti di terzi mantengono le proprie licenze, i cui testi in `licenses/` sono nella lingua originale.

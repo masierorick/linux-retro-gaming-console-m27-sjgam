@@ -771,7 +771,7 @@ static int approach(float *v, float t)
 	return 1;
 }
 
-__asm__(".section .rodata\n.balign 4\n.globl bg1\n.globl bg2\n.globl bg3\n.globl bg4\nbg1:\n.incbin \"../sfondi/sfondo1.jpg\"\nbg2:\n.incbin \"../sfondi/sfondo2.jpg\"\nbg3:\n.incbin \"../sfondi/sfondo3.jpg\"\nbg4:\n.previous\n");
+__asm__(".section .rodata\n.balign 4\n.globl bg1\n.globl bg2\n.globl bg3\n.globl bg4\nbg1:\n.incbin \"../backgrounds/sfondo1.jpg\"\nbg2:\n.incbin \"../backgrounds/sfondo2.jpg\"\nbg3:\n.incbin \"../backgrounds/sfondo3.jpg\"\nbg4:\n.previous\n");
 extern const unsigned char bg1[], bg2[], bg3[], bg4[];
 /* Sfondo della home: immagine a tutto schermo, piu' scura dove ci sono le scritte. Ritorna 0 se va usato il colore. */
 static int home_bg(uint32_t tint)

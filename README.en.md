@@ -10,8 +10,8 @@ It turns the **SJGAM M27** handheld into a Linux game console: it boots straight
 
 | | |
 |---|---|
-| ![Home](docs/schermate/en/home.png) | ![Covers](docs/schermate/en/covers.png) |
-| ![List](docs/schermate/en/list.png) | ![Settings](docs/schermate/en/settings.png) |
+| ![Home](docs/screenshots/en/home.png) | ![Covers](docs/screenshots/en/covers.png) |
+| ![List](docs/screenshots/en/list.png) | ![Settings](docs/screenshots/en/settings.png) |
 
 *Menu screens rendered on a PC from the same code that runs on the console. Games and covers are made up: they are not included.*
 
@@ -37,17 +37,18 @@ In short: back up the console → add one file to `/system` → ADB → `install
 
 ## What is missing
 
-- **Dreamcast**: the front end is here (`m27_dc`), the emulator is not. The factory one is a vendor file, altered so that it cannot be used elsewhere, and it is neither distributed nor modified here. If you have your own Flycast libretro core for ARMv7, OpenGL ES 2.0 and Android 4.4, save it as `2_linux/scaricati/flycast.so` before installing.
+- **Dreamcast**: the front end is here (`m27_dc`), the emulator is not. The factory one is a vendor file, altered so that it cannot be used elsewhere, and it is neither distributed nor modified here. If you have your own Flycast libretro core for ARMv7, OpenGL ES 2.0 and Android 4.4, save it as `2_linux/downloads/flycast.so` before installing.
 - **Nintendo DS**.
 
 ## Contents
 
 | Folder | Contents |
 |---|---|
-| `1_sblocco/` | unlock: backup, change to `/system`, ADB files for the microSD |
+| `1_unlock/` | unlock: backup, change to `/system`, ADB files for the microSD |
 | `2_linux/` | prebuilt menu and emulators, installation, direct boot, updates, file check |
-| `sorgenti/` | all the source code and the scripts to rebuild it |
-| `docs/` | guides in Italian and English |
+| `source/` | all the source code and the scripts to rebuild it |
+| `docs/` | guides in Italian and English, screenshots |
+| `licenses/` | licence texts of the emulators |
 
 ## Licence and thanks
 

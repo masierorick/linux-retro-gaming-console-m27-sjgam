@@ -12,8 +12,8 @@ Trasforma la handheld **SJGAM M27** in una console di gioco Linux: si accende di
 
 | | |
 |---|---|
-| ![Home](docs/schermate/home.png) | ![Copertine](docs/schermate/copertine.png) |
-| ![Elenco](docs/schermate/elenco.png) | ![Impostazioni](docs/schermate/impostazioni.png) |
+| ![Home](docs/screenshots/home.png) | ![Copertine](docs/screenshots/copertine.png) |
+| ![Elenco](docs/screenshots/elenco.png) | ![Impostazioni](docs/screenshots/impostazioni.png) |
 
 *Schermate del menu generate al PC con lo stesso codice della console. Giochi e copertine sono inventati: non sono inclusi.*
 
@@ -39,17 +39,18 @@ In breve: backup della console → aggiunta di un file a `/system` → ADB → `
 
 ## Cosa non c'è
 
-- **Dreamcast**: il programma c'è (`m27_dc`), l'emulatore no. Quello di fabbrica è un file del produttore, alterato perché non si possa usare altrove, e non viene distribuito né modificato qui. Chi ha un proprio core libretro Flycast per ARMv7, OpenGL ES 2.0 e Android 4.4 può metterlo in `2_linux/scaricati/flycast.so` prima di installare.
+- **Dreamcast**: il programma c'è (`m27_dc`), l'emulatore no. Quello di fabbrica è un file del produttore, alterato perché non si possa usare altrove, e non viene distribuito né modificato qui. Chi ha un proprio core libretro Flycast per ARMv7, OpenGL ES 2.0 e Android 4.4 può metterlo in `2_linux/downloads/flycast.so` prima di installare.
 - **Nintendo DS**.
 
 ## Contenuto
 
 | Cartella | Contenuto |
 |---|---|
-| `1_sblocco/` | backup, modifica di `/system`, file ADB per la microSD |
+| `1_unlock/` | backup, modifica di `/system`, file ADB per la microSD |
 | `2_linux/` | menu ed emulatori già compilati, installazione, avvio diretto, aggiornamento, controllo dei file |
-| `sorgenti/` | tutto il codice e gli script per ricompilarlo |
-| `docs/` | guide in italiano e inglese |
+| `source/` | tutto il codice e gli script per ricompilarlo |
+| `docs/` | guide in italiano e inglese, schermate |
+| `licenses/` | testi delle licenze degli emulatori |
 
 ## Licenza e ringraziamenti
 

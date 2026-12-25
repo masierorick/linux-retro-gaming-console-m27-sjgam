@@ -4,7 +4,7 @@
 
 *Versione italiana: [GUIDA.md](GUIDA.md)*
 
-You need a Linux PC (commands are for Ubuntu/Debian), a **USB data cable** (not a charge-only one), a charged battery and a microSD reader. File names and script messages are in Italian: the ones that matter are explained here and [listed at the end](#script-messages).
+You need a Linux PC (commands are for Ubuntu/Debian), a **USB data cable** (not a charge-only one), a charged battery and a microSD reader. Script names and messages are in Italian: the ones that matter are explained here and [listed at the end](#script-messages).
 
 ## 0. Prepare the PC
 
@@ -37,7 +37,7 @@ You should see a line with `Vid=0x2207,Pid=0x310b` and `Loader`.
 Copy the console's contents (read-only):
 
 ```bash
-cd 1_sblocco
+cd 1_unlock
 sudo python3 m27_dump.py --system
 ```
 
@@ -64,7 +64,7 @@ To undo, before any other change to `/system`: `sudo python3 m27_patch.py restor
 ## 3. Enable ADB
 
 1. Power off the console and put the microSD in the PC.
-2. Copy the two files in `1_sblocco/microsd/` to the root of the card: `m27_boot.sh` and `m27_adb.ko`.
+2. Copy the two files in `1_unlock/microsd/` to the root of the card: `m27_boot.sh` and `m27_adb.ko`.
 3. Put the card back, power on the console and connect the USB cable.
 4. Wait about a minute, then:
 
@@ -142,7 +142,7 @@ Games go in `roms/` on the microSD, in the original folders:
 `nes FC nesh snes sfc megadrive genesis GENH MASTERSYSTEM gamegear gb gbc gba GBAH arcade cps1 cps2 cps3 fbneo mame psx n64 psp DREAMCAST pcengine PCENGINECD NGP ngpc WONDERSWAN WONDERSWANCOLOR atari2600 atari5200 atari7800 atarilynx DOS`
 
 - Covers are in `roms/SYSTEM/images/`, with the same name as the game. System icons are read from `iroms/`, already on the original card.
-- Games with Chinese or Japanese file names are shown with an English title: first from `sorgenti/menu/titoli.txt`, then from the folder's `gamelist.xml`. Files are not renamed. Some titles are uncertain: corrections are welcome.
+- Games with Chinese or Japanese file names are shown with an English title: first from `source/menu/titoli.txt`, then from the folder's `gamelist.xml`. Files are not renamed. Some titles are uncertain: corrections are welcome.
 - BIOS files go in `/data/local/m27/bios`: `sudo adb push FILE /data/local/m27/bios/`
 - Saves: `/data/local/m27/salvataggi`; PSP: `/data/local/m27/psp`
 - Lights around the joysticks: Settings → Joystick lights (On / Off). The hardware only allows on or off.

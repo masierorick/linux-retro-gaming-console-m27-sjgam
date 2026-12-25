@@ -2,7 +2,7 @@
 m27_dump_*/
 *.img
 *.apk
-2_linux/scaricati/
-sorgenti/lavoro/
-sorgenti/uscita/
+2_linux/downloads/
+source/build/
+source/output/
 __pycache__/

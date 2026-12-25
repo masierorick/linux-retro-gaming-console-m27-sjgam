@@ -26,7 +26,7 @@ The programs in `2_linux/console/` contain emulators by other authors. **Some of
 | `m27_a78` | ProSystem | GPL-2.0 |
 | `m27_dos` | DOSBox Pure | GPL-2.0 |
 
-The full texts are in `licenze/`. The exact version and source address of each emulator are in `sorgenti/emulatori.txt`; `sorgenti/compila_emulatori.sh` downloads and rebuilds them. No emulator has been modified.
+The full texts are in `licenses/`. The exact version and source address of each emulator are in `source/emulatori.txt`; `source/compila_emulatori.sh` downloads and rebuilds them. No emulator has been modified.
 
 Not included, but obtained during installation:
 
