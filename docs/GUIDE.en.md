@@ -10,8 +10,8 @@ You need a Linux PC (commands are for Ubuntu/Debian), a **USB data cable** (not 
 
 ```bash
 sudo apt install rkdeveloptool e2fsprogs adb python3 curl git
-git clone https://github.com/masierorick/linux-retrogame-console-m27-sjgam
-cd linux-retrogame-console-m27-sjgam
+git clone https://github.com/masierorick/linux-retro-gaming-console-m27-sjgam
+cd linux-retro-gaming-console-m27-sjgam
 ```
 
 ## 1. Back up
