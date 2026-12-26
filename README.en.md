@@ -1,6 +1,6 @@
-![Linux Retrogame Console](docs/logo.png)
+![Linux Retro Gaming Console](docs/logo.png)
 
-# Linux Retrogame Console for the SJGAM M27 handheld console
+# Linux Retro Gaming Console for the SJGAM M27 handheld console
 
 > **For the SJGAM M27 handheld only** (Rockchip RK3188, 1024×600 screen, Android 4.4). Not for other consoles, including other SJGAM models.
 

@@ -20,7 +20,7 @@ MAX_CHANGED = 4 * 1024 * 1024
 TARGET = "/etc/install-recovery.sh"
 
 HOOK = r"""#!/system/bin/sh
-# Linux Retrogame Console per SJGAM M27: avvio diretto, poi lo script sulla microSD.
+# Linux Retro Gaming Console per SJGAM M27: avvio diretto, poi lo script sulla microSD.
 A=/data/local/m27/m27_avvio.sh
 SD=/mnt/external_sd
 [ -f $A ] && sh $A

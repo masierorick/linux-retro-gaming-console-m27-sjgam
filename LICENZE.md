@@ -39,7 +39,7 @@ Altri componenti: Open Sans (`latin.ttf`, SIL OFL 1.1), WenQuanYi Zen Hei (`cjk.
 
 Traduzione di cortesia, senza valore legale: fa fede il testo inglese in [LICENSE](LICENSE).
 
-> Copyright (c) 2026 Linux Retrogame Console contributors
+> Copyright (c) 2026 Linux Retro Gaming Console contributors
 >
 > È concesso gratuitamente, a chiunque ottenga una copia di questo software e dei file di documentazione associati (il "Software"), il permesso di trattare il Software senza restrizioni, compresi senza limitazione i diritti di usare, copiare, modificare, unire, pubblicare, distribuire, concedere in sublicenza e/o vendere copie del Software, e di permettere di fare altrettanto a chi riceve il Software, alle seguenti condizioni:
 >

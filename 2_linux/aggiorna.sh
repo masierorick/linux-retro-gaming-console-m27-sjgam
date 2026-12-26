@@ -1,12 +1,12 @@
 #!/bin/bash
-# Aggiorna menu ed emulatori di Linux Retrogame Console. Si puo' lanciare con il menu aperto, ma senza un gioco in corso.
+# Aggiorna menu ed emulatori di Linux Retro Gaming Console. Si puo' lanciare con il menu aperto, ma senza un gioco in corso.
 set -e
 cd "$(dirname "$0")"
 D=/data/local/m27
 ADB=${ADB:-sudo adb}
 a() { $ADB "$@" < /dev/null; }
 a wait-for-device
-a shell ls $D/m27_menu | grep -q "No such" && { echo "ERRORE: Linux Retrogame Console non e' installato"; exit 1; }
+a shell ls $D/m27_menu | grep -q "No such" && { echo "ERRORE: Linux Retro Gaming Console non e' installato"; exit 1; }
 n=0
 for f in console/m27_*; do
 	b=${f##*/}

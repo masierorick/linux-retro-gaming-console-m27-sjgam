@@ -1,5 +1,5 @@
 #!/bin/bash
-# Elenca i file di Linux Retrogame Console sulla SJGAM M27 e segnala quelli vecchi. Legge soltanto: non cancella nulla.
+# Elenca i file di Linux Retro Gaming Console sulla SJGAM M27 e segnala quelli vecchi. Legge soltanto: non cancella nulla.
 ADB=${ADB:-sudo adb}
 D=/data/local/m27
 a() { $ADB shell "$@" < /dev/null | tr -d '\r'; }

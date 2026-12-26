@@ -1049,7 +1049,7 @@ static void draw_info(void)
 	struct statvfs v;
 	FILE *f = fopen("/proc/sys/kernel/osrelease", "r");
 	if (f) { if (fgets(k, sizeof k, f)) k[strcspn(k, "\n")] = 0; fclose(f); }
-	snprintf(l[n++], 120, "Linux Retrogame Console 3.0");
+	snprintf(l[n++], 120, "Linux Retro Gaming Console 3.1");
 	snprintf(l[n++], 120, "Kernel %s", k);
 	snprintf(l[n++], 120, "1024 x 600, RK3188");
 	if (!statvfs("/data", &v)) snprintf(l[n++], 120, "/data: %lu MB", (unsigned long)((unsigned long long)v.f_bavail * v.f_frsize >> 20));

@@ -1,5 +1,5 @@
 #!/bin/bash
-# Installa Linux Retrogame Console nella memoria interna della M27. Non scrive sulla microSD e non tocca /system.
+# Installa Linux Retro Gaming Console nella memoria interna della M27. Non scrive sulla microSD e non tocca /system.
 #   ./installa.sh          (con ADB="adb" davanti, se sul tuo PC adb funziona senza sudo)
 set -e
 cd "$(dirname "$0")"
