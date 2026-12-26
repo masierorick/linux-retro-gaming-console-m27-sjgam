@@ -1,59 +1,57 @@
 ![Linux Retro Gaming Console](docs/logo.png)
 
-# Linux Retro Gaming Console per la console portatile (handheld) SJGAM M27
+# Linux Retro Gaming Console for the SJGAM M27 handheld console
 
-> **Solo per la handheld SJGAM M27** (chip Rockchip RK3188, schermo 1024×600, Android 4.4). Non è adatto ad altre console, nemmeno ad altri modelli SJGAM.
->
-> **For the SJGAM M27 handheld only.** English version: [README.en.md](README.en.md)
+> **For the SJGAM M27 handheld only** (Rockchip RK3188, 1024×600 screen, Android 4.4). Not for other consoles, including other SJGAM models.
 
-Trasforma la handheld **SJGAM M27** in una console di gioco Linux: si accende direttamente in un menu grafico, senza avviare Android, e usa i giochi già presenti sulla microSD. Attiva anche ADB root via USB.
+It turns the **SJGAM M27** handheld into a Linux game console: it boots straight into a graphical menu, without starting Android, and uses the games already on the microSD. It also enables root ADB over USB.
 
-**🇮🇹 Italiano** · [🇬🇧 English](README.en.md)
+[🇮🇹 Italiano](README.it.md) · **🇬🇧 English**
 
 | | |
 |---|---|
-| ![Home](docs/screenshots/home.png) | ![Copertine](docs/screenshots/copertine.png) |
-| ![Elenco](docs/screenshots/elenco.png) | ![Impostazioni](docs/screenshots/impostazioni.png) |
+| ![Home](docs/screenshots/en/home.png) | ![Covers](docs/screenshots/en/covers.png) |
+| ![List](docs/screenshots/en/list.png) | ![Settings](docs/screenshots/en/settings.png) |
 
-*Schermate del menu generate al PC con lo stesso codice della console. Giochi e copertine sono inventati: non sono inclusi.*
+*Menu screens rendered on a PC from the same code that runs on the console. Games and covers are made up: they are not included.*
 
-- Menu a schermo intero 1024×600 in 5 lingue, con copertine, giochi recenti, sfondi e impostazioni
-- Luci dei joystick accese o spente dalle impostazioni
-- Un menu dentro ogni gioco (tieni premuto START): salva, carica, riavvia, esci
-- NES, SNES, Mega Drive, Master System, Game Gear, Game Boy/Color/Advance, PlayStation, Nintendo 64, PSP, PC Engine e CD, Neo Geo Pocket, WonderSwan, Atari 2600/5200/7800/Lynx, MS-DOS, arcade (CPS-1/2/3, FBNeo, MAME)
-- Grafica 3D sul chip Mali-400 anche con Android fermo
-- Android resta installato e si può sempre riaprire
+- Full-screen 1024×600 menu in 5 languages, with covers, recently played games, backgrounds and settings
+- Joystick lights on or off from the settings
+- A menu inside every game (hold START): save, load, restart, quit
+- NES, SNES, Mega Drive, Master System, Game Gear, Game Boy/Color/Advance, PlayStation, Nintendo 64, PSP, PC Engine and CD, Neo Geo Pocket, WonderSwan, Atari 2600/5200/7800/Lynx, MS-DOS, arcade (CPS-1/2/3, FBNeo, MAME)
+- 3D graphics on the Mali-400 chip even with Android stopped
+- Android stays installed and can always be opened again
 
-## Come si installa
+## Installation
 
-➡️ **[Guida completa](docs/GUIDA.md)**
+➡️ **[Full guide](docs/GUIDE.en.md)**
 
-In breve: backup della console → aggiunta di un file a `/system` → ADB → `installa.sh` → `avvio_diretto.sh attiva`.
+In short: back up the console → add one file to `/system` → ADB → `installa.sh` → `avvio_diretto.sh attiva`.
 
-## Prima di iniziare
+## Before you start
 
-- Funziona **solo** con la handheld SJGAM M27, chip **RK3188**, Android 4.4, kernel di fabbrica **3.0.36+ #1857**. Gli script controllano e si fermano se trovano altro.
-- È stato provato su **una sola console**. Modificare il sistema può renderla inutilizzabile: fai il backup, lo fai a tuo rischio.
-- Dopo l'installazione ADB dà accesso **root senza chiedere conferma** a chiunque colleghi un cavo USB.
-- **ROM e BIOS non sono inclusi** e non vanno chiesti qui.
+- It works **only** on the SJGAM M27 handheld, **RK3188** chip, Android 4.4, stock kernel **3.0.36+ #1857**. The scripts check this and stop if they find anything else.
+- It has been tested on **a single console**. Changing the system can make it unusable: make the backup, and proceed at your own risk.
+- Once installed, ADB gives **root access without confirmation** to anyone who plugs in a USB cable.
+- **ROMs and BIOS files are not included**: please do not ask for them here.
 
-## Cosa non c'è
+## What is missing
 
-- **Dreamcast**: il programma c'è (`m27_dc`), l'emulatore no. Quello di fabbrica è un file del produttore, alterato perché non si possa usare altrove, e non viene distribuito né modificato qui. Chi ha un proprio core libretro Flycast per ARMv7, OpenGL ES 2.0 e Android 4.4 può metterlo in `2_linux/downloads/flycast.so` prima di installare.
+- **Dreamcast**: the front end is here (`m27_dc`), the emulator is not. The factory one is a vendor file, altered so that it cannot be used elsewhere, and it is neither distributed nor modified here. If you have your own Flycast libretro core for ARMv7, OpenGL ES 2.0 and Android 4.4, save it as `2_linux/downloads/flycast.so` before installing.
 - **Nintendo DS**.
 
-## Contenuto
+## Contents
 
-| Cartella | Contenuto |
+| Folder | Contents |
 |---|---|
-| `1_unlock/` | backup, modifica di `/system`, file ADB per la microSD |
-| `2_linux/` | menu ed emulatori già compilati, installazione, avvio diretto, aggiornamento, controllo dei file |
-| `source/` | tutto il codice e gli script per ricompilarlo |
-| `docs/` | guide in italiano e inglese, schermate |
-| `licenses/` | testi delle licenze degli emulatori |
+| `1_unlock/` | unlock: backup, change to `/system`, ADB files for the microSD |
+| `2_linux/` | prebuilt menu and emulators, installation, direct boot, updates, file check |
+| `source/` | all the source code and the scripts to rebuild it |
+| `docs/` | guides in Italian and English, screenshots |
+| `licenses/` | licence texts of the emulators |
 
-## Licenza e ringraziamenti
+## Licence and thanks
 
-Codice originale MIT, modulo ADB GPL-2.0. Alcuni emulatori **vietano l'uso commerciale**: vedi [LICENZE.md](LICENZE.md).
+Original code MIT, ADB module GPL-2.0. Some emulators **forbid commercial use**: see [LICENSES.en.md](LICENSES.en.md).
 
-Grazie agli autori degli emulatori e di libretro, a [bbelos/rk3188-kernel](https://github.com/bbelos/rk3188-kernel) per i sorgenti del kernel e a [Sjgam-m27-Unclock](https://github.com/wisittheunknow-sys/Sjgam-m27-Unclock) per lo studio della console, compresa la modalità Loader.
+Thanks to the authors of the emulators and of libretro, to [bbelos/rk3188-kernel](https://github.com/bbelos/rk3188-kernel) for the kernel sources and to [Sjgam-m27-Unclock](https://github.com/wisittheunknow-sys/Sjgam-m27-Unclock) for the study of the console, including Loader mode.

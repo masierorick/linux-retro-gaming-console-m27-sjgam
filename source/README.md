@@ -1,6 +1,6 @@
 # Building
 
-*Versione italiana: [LEGGIMI.md](LEGGIMI.md)*
+*Versione italiana: [README.it.md](README.it.md)*
 
 On 64-bit Ubuntu/Debian:
 
