@@ -34,18 +34,18 @@ def pad(s):
 def new(): return Image.new('RGBA',(W,H))
 def cx(*w): return (W-sum(w))//2
 def a():  # sala giochi: pixel, oro e ombra a gradini
-    im=new(); f=F('press-start-2p-400',26); m=mask('LINUX RETRO GAMING CONSOLE',f,1); p=pad(3); x=cx(p.width+20,m.width); y=28
+    im=new(); f=F('press-start-2p-400',26); m=mask('LINUX RETRO GAMING CONSOLE',f,0); p=pad(3); x=cx(p.width+20,m.width); y=28
     for q,xy in((p,(x,y)),(m,(x+p.width+20,y+(p.height-m.height)//2))):
         for k in range(5,0,-1): put(im,q,(xy[0]+k,xy[1]+k),hx('7a1f2b')+(255,))
         put(im,grow(q,2),(xy[0]-2,xy[1]-2),hx('1a0b12')+(255,)); put(im,q,xy,grad(q.size,[(0,hx('fff3a0')),(.48,hx('ffc93c')),(.52,hx('ff9a1f')),(1,hx('f25a1d'))]))
     return im
 def b():  # neon
-    im=new(); m1=mask('LINUX',F('monoton-400',50),2); m2=mask('RETRO GAMING CONSOLE',F('orbitron-700',30),5); x=cx(m1.width,26,m2.width); y1=(H-m1.height)//2+2
+    im=new(); m1=mask('LINUX',F('monoton-400',50),2); m2=mask('RETRO GAMING CONSOLE',F('orbitron-700',30),4); x=cx(m1.width,26,m2.width); y1=(H-m1.height)//2+2
     y2=(H-m2.height)//2+2
     glow(im,m1,(x,y1),hx('ff2d95'),8,1.7); glow(im,m1,(x,y1),hx('ff2d95'),3,1.2); put(im,m1,(x,y1),hx('ffd9ec')+(255,))
     x2=x+m1.width+26; glow(im,m2,(x2,y2),hx('19d3ff'),8,1.5); glow(im,m2,(x2,y2),hx('19d3ff'),3,1.2); put(im,m2,(x2,y2),hx('e2fbff')+(255,)); return im
 def c():  # cromo anni 80
-    im=new(); m=mask('LINUX RETRO GAMING CONSOLE',F('audiowide-400',41),1); x=cx(m.width); y=(H-m.height)//2-2
+    im=new(); m=mask('LINUX RETRO GAMING CONSOLE',F('audiowide-400',39),1); x=cx(m.width); y=(H-m.height)//2-2
     put(im,grow(m,3),(x-3,y-3),hx('1b1040')+(255,))
     put(im,grow(m,1),(x-1,y-1),hx('ff7ad9')+(255,))
     put(im,m,(x,y),grad(m.size,[(0,hx('3a7bff')),(.46,hx('dff4ff')),(.5,hx('5a1e78')),(.56,hx('c93a9a')),(1,hx('ffd36b'))]))

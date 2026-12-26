@@ -10,6 +10,14 @@ Trasforma la handheld **SJGAM M27** in una console di gioco Linux: si accende di
 
 **🇮🇹 Italiano** · [🇬🇧 English](README.md)
 
+![La SJGAM M27 con Linux Retro Gaming Console](docs/photos/home.jpg)
+
+| | |
+|---|---|
+| ![Elenco dei giochi sulla console](docs/photos/list.jpg) | ![Copertine sulla console](docs/photos/covers.jpg) |
+
+*Foto di una vera SJGAM M27. Giochi e copertine che si vedono sono sulla microSD venduta con la console: non sono inclusi in questo progetto.*
+
 | | |
 |---|---|
 | ![Home](docs/screenshots/home.png) | ![Copertine](docs/screenshots/copertine.png) |
@@ -49,7 +57,7 @@ In breve: backup della console → aggiunta di un file a `/system` → ADB → `
 | `1_unlock/` | backup, modifica di `/system`, file ADB per la microSD |
 | `2_linux/` | menu ed emulatori già compilati, installazione, avvio diretto, aggiornamento, controllo dei file |
 | `source/` | tutto il codice e gli script per ricompilarlo |
-| `docs/` | guide in italiano e inglese, schermate |
+| `docs/` | guide in italiano e inglese, schermate, foto |
 | `licenses/` | testi delle licenze degli emulatori |
 
 ## Licenza e ringraziamenti
